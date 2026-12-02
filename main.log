@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.7.6)  26 NOV 2026 15:52
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.7.6)  2 DEC 2026 08:46
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -2897,44 +2897,49 @@ File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [222]
-Overfull \hbox (4.42477pt too wide) in paragraph at lines 35--36
-[]\TU/SimSun(0)/m/n/12.045 该 工 况 的 裕 度 取 决 于 退 刀 槽 的 圆 角 质 量 而 非 材 料。|  退 刀 槽 槽 底 $\OML/cmm/m/it/12.045 ^^^\OT1/cmr/m/n/12.045 58\OML/cmm/m/it/12.045 :\OT1/cmr/m/n/12.045 05$ \TU/SimSun(0)/m/n/12.045 较 该 端 \TU/TeXGyreTermesX(0)/m/n/12.045 Tr65$\OMS/cmsy/m/n/12.045 ^^B$\TU/TeXGyreTermesX(0)/m/n/12.045 4
- []
-
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
-[223])
+ [223])
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [224]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [225]
+ [225] (./chapters/chapter3/part7-life.tex
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [226]
-Overfull \hbox (14.87474pt too wide) in paragraph at lines 665--670
-\TU/TeXGyreTermesX(0)/m/n/12.045 5/8[]\TU/SimSun(0)/m/n/12.045 下 部 近 悬 挂 器 井 段  |— —|  可 变 径 刮 管 器 收 回 外 径 \TU/TeXGyreTermesX(0)/m/n/12.045 136mm |\TU/SimSun(0)/m/n/12.045 （本 体 最 大 外 径 \TU/TeXGyreTermesX(0)/m/n/12.045 139.50mm\TU/SimSun(0)/m/n/12.045 ）|
- []
-
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
-[227]
+ [227])
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [228]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [229]
+Overfull \hbox (14.87474pt too wide) in paragraph at lines 666--671
+\TU/TeXGyreTermesX(0)/m/n/12.045 5/8[]\TU/SimSun(0)/m/n/12.045 下 部 近 悬 挂 器 井 段  |— —|  可 变 径 刮 管 器 收 回 外 径 \TU/TeXGyreTermesX(0)/m/n/12.045 136mm |\TU/SimSun(0)/m/n/12.045 （本 体 最 大 外 径 \TU/TeXGyreTermesX(0)/m/n/12.045 139.50mm\TU/SimSun(0)/m/n/12.045 ）|
+ []
+
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [230]
+[230]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [231]) (./chapters/research4-6/entry.tex
+ [231]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [232]
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [233]
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [234]) (./chapters/research4-6/entry.tex
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [235]
 
 Package fontspec Info: 
 (fontspec)             Could not resolve font "SimSun/I" (it probably doesn't
@@ -2967,7 +2972,7 @@ Package fontspec Info:
 第五章
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
-[233
+[236
 
 
 ]
@@ -2977,7 +2982,7 @@ File: figure/research4-6/fig6-02-1.png Graphic file (type bmp)
 <figure/research4-6/fig6-02-1.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [234]
+ [237]
 File: figure/research4-6/fig6-03-1.jpg Graphic file (type bmp)
 <figure/research4-6/fig6-03-1.jpg>
 File: figure/research4-6/fig6-04-1.jpg Graphic file (type bmp)
@@ -2989,22 +2994,22 @@ Missing character: There is no ∶ (U+2236) in font Times New Roman/OT:script=la
 Missing character: There is no ∶ (U+2236) in font Times New Roman/OT:script=latn;language=dflt;!
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
-[235]
+[238]
 File: figure/research4-6/fig6-05-1.png Graphic file (type bmp)
 <figure/research4-6/fig6-05-1.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [236]
+ [239]
 File: figure/research4-6/fig6-06-1.png Graphic file (type bmp)
 <figure/research4-6/fig6-06-1.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [237]
+ [240]
 File: figure/research4-6/fig6-07-1.png Graphic file (type bmp)
 <figure/research4-6/fig6-07-1.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [238]
+ [241]
 File: figure/research4-6/fig6-08-1.png Graphic file (type bmp)
 <figure/research4-6/fig6-08-1.png>
 File: figure/research4-6/fig6-09-1.png Graphic file (type bmp)
@@ -3012,35 +3017,35 @@ File: figure/research4-6/fig6-09-1.png Graphic file (type bmp)
 )
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [239]
+ [242]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [240]) (./chapters/bib.tex
+ [243]) (./chapters/bib.tex
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [241
+ [244
 
 
 
 ])
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [242] (./chapters/appendix1.tex
+ [245] (./chapters/appendix1.tex
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [243
+ [246
 
 ]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [244]
+ [247]
 
-LaTeX Warning: Reference `sec:r46-5.1' on page 245 undefined on input line 76.
+LaTeX Warning: Reference `sec:r46-5.1' on page 248 undefined on input line 76.
 
 )
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [245] (./main.aux)
+ [248] (./main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2020/03/25>
@@ -3050,15 +3055,15 @@ L3 programming layer <2020/03/25>
 LaTeX Warning: There were undefined references.
 
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 55E97E64C30D8E1DCE8CFD3AA7356A93;22168.
+(rerunfilecheck)             Checksum: E05CB3E87FAFC0F10B35A6FFB3836AB1;23114.
  ) 
 Here is how much of TeX's memory you used:
- 52110 strings out of 470139
- 1387085 string characters out of 5477718
- 1755245 words of memory out of 5000000
- 79500 multiletter control sequences out of 15000+600000
+ 52125 strings out of 470139
+ 1387465 string characters out of 5477718
+ 1755548 words of memory out of 5000000
+ 79512 multiletter control sequences out of 15000+600000
  658162 words of font info for 222 fonts, out of 8000000 for 9000
  36 hyphenation exceptions out of 8191
  93i,22n,117p,1579b,2334s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on main.xdv (258 pages, 3966432 bytes).
+Output written on main.xdv (261 pages, 4032460 bytes).

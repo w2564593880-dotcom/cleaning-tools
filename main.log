@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.7.6)  2 DEC 2026 16:50
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.7.6)  8 DEC 2026 15:32
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1880,13 +1880,19 @@ File: figure/research4-6/cosl-header.png Graphic file (type bmp)
  [7]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [8])
+ [8]
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [9]
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [10])
 \tf@toc=\write5
 \openout5 = `main.toc'.
 
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [9] (./chapters/survey/chapter-survey.tex
+ [11] (./chapters/survey/chapter-survey.tex
 第一章
 LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/b/n' will be
 (Font)              scaled to size 12.0pt on input line 21.
@@ -2672,9 +2678,14 @@ File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 File: figure/chapter3/part1-3in1/hydraulic-scraper-blades.png Graphic file (typ
 e bmp)
 <figure/chapter3/part1-3in1/hydraulic-scraper-blades.png>
+
+Overfull \hbox (539.66776pt too wide) in paragraph at lines 414--415
+ [][] 
+ []
+
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [110]
+[110]
 File: figure/chapter3/part1-3in1/rotary-nozzle-makeup.png Graphic file (type bm
 p)
 <figure/chapter3/part1-3in1/rotary-nozzle-makeup.png>
@@ -2689,8 +2700,7 @@ File: figure/research4-6/cosl-header.png Graphic file (type bmp)
  [112]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [113])
-(./chapters/chapter3/part2-4in1.tex
+ [113]) (./chapters/chapter3/part2-4in1.tex
 File: figure/chapter3/structure-4-in-1.png Graphic file (type bmp)
 <figure/chapter3/structure-4-in-1.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
@@ -2713,7 +2723,8 @@ hic file (type bmp)
 <figure/chapter3/dynamic-system-torsional-spring-mechanism-4-in-1.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [116]
+
+[116]
 File: figure/chapter3/upper-sub-4-in-1.png Graphic file (type bmp)
 <figure/chapter3/upper-sub-4-in-1.png>
 File: figure/chapter3/lowwer-sub-4-in-1.png Graphic file (type bmp)
@@ -2732,8 +2743,7 @@ File: figure/research4-6/cosl-header.png Graphic file (type bmp)
  [119]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
-
-[120]
+ [120]
 File: figure/chapter3/flat-shear-key.png Graphic file (type bmp)
 <figure/chapter3/flat-shear-key.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
@@ -2753,7 +2763,9 @@ File: figure/chapter3/pitch-spring.png Graphic file (type bmp)
 <figure/chapter3/pitch-spring.png>
 File: figure/chapter3/oscillating-spring.png Graphic file (type bmp)
 <figure/chapter3/oscillating-spring.png>
-
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [124]
 Overfull \hbox (5.69885pt too wide) in paragraph at lines 427--428
 []$\OML/cmm/m/it/12.045 G$\TU/TeXGyreTermesX(0)/m/n/12.045 –\TU/SimSun(0)/m/n/1
 2.045 弹 簧 材 料 的 切 变 模 量，|  取 $\OML/cmm/m/it/12.045 G \OT1/cmr/m/n/12.045 = 79 [
@@ -2764,10 +2776,7 @@ U/SimSun(0)/m/n/12.045 ，|
 
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
-[124]
-File: figure/research4-6/cosl-header.png Graphic file (type bmp)
-<figure/research4-6/cosl-header.png>
- [125]
+[125]
 Overfull \hbox (0.35088pt too wide) in paragraph at lines 484--485
 []$\OML/cmm/m/it/12.045 G$\TU/TeXGyreTermesX(0)/m/n/12.045 –\TU/SimSun(0)/m/n/1
 2.045 弹 簧 材 料 的 切 变 模 量，|  取 $\OML/cmm/m/it/12.045 G \OT1/cmr/m/n/12.045 = 79 [
@@ -3631,12 +3640,212 @@ Package fontspec Info:
 (fontspec)             <->"SimSun/OT:script=hani;language=dflt;embolden=2;"
 
 
-(./chapters/research4-6/chapter6.tex
+(./chapters/research4-6/chapter4.tex
 第五章
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
 [237
 
+
+]
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [238]
+File: figure/research4-6/fig4-01-1.jpg Graphic file (type bmp)
+<figure/research4-6/fig4-01-1.jpg>
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [239]
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [240]
+File: figure/research4-6/fig4-02-1.png Graphic file (type bmp)
+<figure/research4-6/fig4-02-1.png>
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [241]
+File: figure/research4-6/fig4-03-1.png Graphic file (type bmp)
+<figure/research4-6/fig4-03-1.png>
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [242]
+File: figure/research4-6/fig4-04-1.png Graphic file (type bmp)
+<figure/research4-6/fig4-04-1.png>
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [243]
+File: figure/research4-6/fig4-05-1.jpg Graphic file (type bmp)
+<figure/research4-6/fig4-05-1.jpg>
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [244]
+File: figure/research4-6/fig4-06-1.jpg Graphic file (type bmp)
+<figure/research4-6/fig4-06-1.jpg>
+File: figure/research4-6/fig4-06-2.jpg Graphic file (type bmp)
+<figure/research4-6/fig4-06-2.jpg>
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [245]
+File: figure/research4-6/fig4-07-1.jpg Graphic file (type bmp)
+<figure/research4-6/fig4-07-1.jpg>
+File: figure/research4-6/fig4-07-2.jpg Graphic file (type bmp)
+<figure/research4-6/fig4-07-2.jpg>
+File: figure/research4-6/fig4-08-1.png Graphic file (type bmp)
+<figure/research4-6/fig4-08-1.png>
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [246]
+File: figure/research4-6/fig4-09-1.png Graphic file (type bmp)
+<figure/research4-6/fig4-09-1.png>
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [247]
+File: figure/research4-6/fig4-10-1.png Graphic file (type bmp)
+<figure/research4-6/fig4-10-1.png>
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [248]
+File: figure/research4-6/fig4-11-1.png Graphic file (type bmp)
+<figure/research4-6/fig4-11-1.png>
+)
+(./chapters/research4-6/chapter5.tex
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [249]
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [250]
+第六章
+File: figure/research4-6/fig5-01-1.png Graphic file (type bmp)
+<figure/research4-6/fig5-01-1.png>
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+[251
+
+]
+File: figure/research4-6/fig5-02-1.png Graphic file (type bmp)
+<figure/research4-6/fig5-02-1.png>
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [252]
+File: figure/research4-6/fig5-03-1.png Graphic file (type bmp)
+<figure/research4-6/fig5-03-1.png>
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [253]
+File: figure/research4-6/fig5-04-1.png Graphic file (type bmp)
+<figure/research4-6/fig5-04-1.png>
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [254]
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [255]
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [256]
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [257]
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [258]
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [259]
+Missing character: There is no ∶ (U+2236) in font Times New Roman/OT:script=lat
+n;language=dflt;!
+File: figure/research4-6/fig5-05-1.png Graphic file (type bmp)
+<figure/research4-6/fig5-05-1.png>
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+[260]
+File: figure/research4-6/fig5-06-1.png Graphic file (type bmp)
+<figure/research4-6/fig5-06-1.png>
+File: figure/research4-6/fig5-07-1.png Graphic file (type bmp)
+<figure/research4-6/fig5-07-1.png>
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [261]
+File: figure/research4-6/fig5-08-1.jpg Graphic file (type bmp)
+<figure/research4-6/fig5-08-1.jpg>
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [262]
+File: figure/research4-6/fig5-09-1.png Graphic file (type bmp)
+<figure/research4-6/fig5-09-1.png>
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [263]
+Overfull \hbox (4.05522pt too wide) in paragraph at lines 372--372
+ []|[]| 
+ []
+
+
+Overfull \hbox (4.05522pt too wide) in paragraph at lines 372--372
+ []|[]| 
+ []
+
+File: figure/research4-6/fig5-10-1.jpg Graphic file (type bmp)
+<figure/research4-6/fig5-10-1.jpg>
+File: figure/research4-6/fig5-10-2.jpg Graphic file (type bmp)
+<figure/research4-6/fig5-10-2.jpg>
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+[264]
+File: figure/research4-6/fig5-11-1.png Graphic file (type bmp)
+<figure/research4-6/fig5-11-1.png>
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [265]
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [266]
+File: figure/research4-6/fig5-12-1.png Graphic file (type bmp)
+<figure/research4-6/fig5-12-1.png>
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [267]
+File: figure/research4-6/fig5-13-1.png Graphic file (type bmp)
+<figure/research4-6/fig5-13-1.png>
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [268]
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [269]
+File: figure/research4-6/fig5-14-1.png Graphic file (type bmp)
+<figure/research4-6/fig5-14-1.png>
+File: figure/research4-6/fig5-15-1.png Graphic file (type bmp)
+<figure/research4-6/fig5-15-1.png>
+File: figure/research4-6/fig5-16-1.png Graphic file (type bmp)
+<figure/research4-6/fig5-16-1.png>
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [270]
+File: figure/research4-6/fig5-17-1.png Graphic file (type bmp)
+<figure/research4-6/fig5-17-1.png>
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [271]
+File: figure/research4-6/fig5-18-1.png Graphic file (type bmp)
+<figure/research4-6/fig5-18-1.png>
+File: figure/research4-6/fig5-19-1.png Graphic file (type bmp)
+<figure/research4-6/fig5-19-1.png>
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [272]
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [273])
+(./chapters/research4-6/chapter6.tex
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [274]
+第七章
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+[275
 
 ]
 File: figure/research4-6/fig6-01-1.jpg Graphic file (type bmp)
@@ -3645,7 +3854,7 @@ File: figure/research4-6/fig6-02-1.png Graphic file (type bmp)
 <figure/research4-6/fig6-02-1.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [238]
+ [276]
 File: figure/research4-6/fig6-03-1.jpg Graphic file (type bmp)
 <figure/research4-6/fig6-03-1.jpg>
 File: figure/research4-6/fig6-04-1.jpg Graphic file (type bmp)
@@ -3661,22 +3870,22 @@ Missing character: There is no ∶ (U+2236) in font Times New Roman/OT:script=la
 n;language=dflt;!
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
-[239]
+[277]
 File: figure/research4-6/fig6-05-1.png Graphic file (type bmp)
 <figure/research4-6/fig6-05-1.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [240]
+ [278]
 File: figure/research4-6/fig6-06-1.png Graphic file (type bmp)
 <figure/research4-6/fig6-06-1.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [241]
+ [279]
 File: figure/research4-6/fig6-07-1.png Graphic file (type bmp)
 <figure/research4-6/fig6-07-1.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [242]
+ [280]
 File: figure/research4-6/fig6-08-1.png Graphic file (type bmp)
 <figure/research4-6/fig6-08-1.png>
 File: figure/research4-6/fig6-09-1.png Graphic file (type bmp)
@@ -3684,54 +3893,50 @@ File: figure/research4-6/fig6-09-1.png Graphic file (type bmp)
 )
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [243]
+ [281]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [244]) (./chapters/bib.tex
+ [282]) (./chapters/bib.tex
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [245
+ [283
 
 
 
 ])
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [246]
+ [284]
 (./chapters/appendix1.tex
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [247
+ [285
 
 ]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [248]
-
-LaTeX Warning: Reference `sec:r46-5.1' on page 249 undefined on input line 76.
-
-)
+ [286])
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [249] (./main.aux)
+ [287] (./main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2020/03/25>
  ***********
 
 
-LaTeX Warning: There were undefined references.
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
 
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 65983B288B721EEAD8C2FD0677E81CEB;23368.
+(rerunfilecheck)             Checksum: 65B92A3E68AE7683228A450416388C2C;31128.
  ) 
 Here is how much of TeX's memory you used:
- 52125 strings out of 470139
- 1387388 string characters out of 5477718
- 1755600 words of memory out of 5000000
- 79513 multiletter control sequences out of 15000+600000
- 658162 words of font info for 222 fonts, out of 8000000 for 9000
+ 52803 strings out of 470139
+ 1415745 string characters out of 5477718
+ 1760606 words of memory out of 5000000
+ 80150 multiletter control sequences out of 15000+600000
+ 658178 words of font info for 224 fonts, out of 8000000 for 9000
  36 hyphenation exceptions out of 8191
  93i,22n,117p,1551b,2334s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on main.xdv (262 pages, 4057576 bytes).
+Output written on main.xdv (302 pages, 4544196 bytes).

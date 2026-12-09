@@ -248,7 +248,7 @@ p\propto\left(\frac{F\,E^{*2}}{R^{2}}\right)^{1/3},\qquad
 	\caption{钢刷材质对单丝径向力与接触应力的影响（$\delta=0.5\,\mathrm{mm}$）}
 	\label{tab:brush_material_compare}
 	\renewcommand{\arraystretch}{1.3}
-	\begin{tabular}{lcccccc}
+	\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccccc@{}}
 		\toprule
 		材质 & $E$\,/\,$\mathrm{GPa}$ & $\nu$ & $k$\,/\,$\mathrm{N\cdot mm^{-1}}$ & $F$\,/\,$\mathrm{N}$ & $p/p_{304}$ & 适用井段 \\
 		\midrule
@@ -257,7 +257,7 @@ p\propto\left(\frac{F\,E^{*2}}{R^{2}}\right)^{1/3},\qquad
 		201 & 197 & 0.28 & 0.220 & 0.110 & 1.02 & 非腐蚀短时作业 \\
 		65Mn & 206 & 0.29 & 0.230 & 0.115 & 1.07 & 不推荐 \\
 		\bottomrule
-	\end{tabular}
+	\end{tabular*}
 \end{table}
 
 弹性模量从 $193\,\mathrm{GPa}$ 到 $206\,\mathrm{GPa}$、泊松比在 $0.28\sim0.30$ 之间，端部力只由 $0.108\,\mathrm{N}$ 变到 $0.115\,\mathrm{N}$，接触应力的变化不超过 7\%，与 3.2.4 节四组材料算例得到的 $2.47\sim2.64\,\mathrm{MPa}$、相差约 7\% 相互印证：改变刷丝材料难以显著增强清洁能力。材质不是提高清洁能力的杠杆，选材按耐蚀性与耐磨性确定。常规井段用 304 即可；含 $\mathrm{CO_{2}}$、$\mathrm{H_{2}S}$ 或高氯离子的井段宜用 316L，其钼含量对应力腐蚀与点蚀更有利；201 的耐氯离子能力低于 304，65Mn 在井液中锈蚀快、脱落的锈屑还会污染井筒，二者只宜用于短时或非腐蚀工况，本项目不采用。
@@ -269,7 +269,7 @@ p\propto\left(\frac{F\,E^{*2}}{R^{2}}\right)^{1/3},\qquad
 	\caption{钢丝长度对单丝刚度与接触应力的影响（相对径向变形 $3.3\%$）}
 	\label{tab:brush_length_compare}
 	\renewcommand{\arraystretch}{1.3}
-	\begin{tabular}{lccccc}
+	\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccccc@{}}
 		\toprule
 		$L$\,/\,$\mathrm{mm}$ & 长径比 & $k$\,/\,$\mathrm{N\cdot mm^{-1}}$ & 允许变形\,/\,$\mathrm{mm}$ & $F$\,/\,$\mathrm{N}$ & $p/p_{15}$ \\
 		\midrule
@@ -277,7 +277,7 @@ p\propto\left(\frac{F\,E^{*2}}{R^{2}}\right)^{1/3},\qquad
 		15 & 37.5 & 0.216 & 0.50 & 0.107 & 1.00 \\
 		18 & 45 & 0.125 & 0.59 & 0.074 & 0.88 \\
 		\bottomrule
-	\end{tabular}
+	\end{tabular*}
 \end{table}
 
 长度的影响在两个方向上相反。丝径不变时刚度按 $L^{3}$ 反比变化，$12\,\mathrm{mm}$ 丝的刚度是 $15\,\mathrm{mm}$ 的 1.95 倍，$18\,\mathrm{mm}$ 丝只有 $0.58$ 倍；但屈曲判据用的是相对径向变形而非绝对位移，三档丝长在 $3.3\%$ 处对应的允许变形量分别为 $0.40$、$0.50$、$0.59\,\mathrm{mm}$，端部力分别为 $0.167$、$0.107$、$0.074\,\mathrm{N}$。按 $p\propto L^{-2/3}$ 折算，$12\,\mathrm{mm}$ 丝的接触应力比 $15\,\mathrm{mm}$ 高 16\%、比 $18\,\mathrm{mm}$ 高 32\%，可用的绝对位移反而小了三成。

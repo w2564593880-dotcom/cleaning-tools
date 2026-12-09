@@ -312,7 +312,7 @@ $d$--连杆销的最小直径，mm（取 10\,mm，图号 BJG700005A--活动座�
 \centering
 \caption{可变径刮管工具扭转工况有限元复核结果}
 \label{tab:torsion_var}
-\begin{tabular}{lcc}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcc@{}}
 \hline
 项目 & 数值 & 判据 \\
 \hline
@@ -324,7 +324,7 @@ $d$--连杆销的最小直径，mm（取 10\,mm，图号 BJG700005A--活动座�
 200 次累积损伤 & 0.021 & $\le 1.0$ \\
 疲劳安全系数 & 1.69 & $\ge 1.5$ \\
 \hline
-\end{tabular}
+\end{tabular*}
 \end{table}
 
 \begin{figure}[htbp]
@@ -398,7 +398,10 @@ $d$--连杆销的最小直径，mm（取 10\,mm，图号 BJG700005A--活动座�
 
 \begin{figure}[htbp]
 	\centering
-	\includegraphics[width=0.55\textwidth]{figure/chapter3/part5/ggq95-workseq.png}
+	% 原图两幅不等宽（右幅“9-5/8″套管”标注占位长），整幅居中时两管之间的中线偏左约 1.3 cm；
+	% 这里整体右移 1.3 cm（\hspace 在居中行中只生效一半），使两管中线落在版心中心线上
+	\hspace*{2.6cm}\includegraphics[width=0.55\textwidth]{figure/chapter3/part5/ggq95-workseq.png}
+	\captionsetup{justification=centering}
 	\caption{可变径刮管器的工作顺序（左：在 7\inch 套管内刮刀收回、随管柱下行通过；右：上提至 9-5/8\inch 套管、投球憋压后刮刀张开贴壁刮削）}
 	\label{fig:ggq95_workseq}
 \end{figure}

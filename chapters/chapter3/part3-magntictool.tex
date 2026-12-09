@@ -453,6 +453,8 @@ $D'_u$--9-5/8\inch 规格上部强磁架外圆直径，mm（取 $D'_u = 184.16\,
 
 经测试，9-5/8\inch 规格单根工具的总吸附容量为 $V_{\max} = 8\,\text{L}$。需要说明的是，上式中的环空部分为工具外圆与套管内壁之间的过流通道，磁性碎屑只能部分滞留，故计入环空几何容积的计算结果为理论上限值。
 
+综合上述两规格的计算与实测结果，合同条款 5.2.1.3（2）要求的吸附容量不小于 50\,L 由工具组合口径兑现：7\inch 规格单根工具的吸附容量为 28.26\,L，两根工具串接后为 56.52\,L，已大于 50\,L；9-5/8\inch 规格单根工具的实测吸附量为 8\,L，其中侧吸沟槽容积为 4.38\,L，计入上部环空后的理论上限为 20.98\,L，二者之差即环空过流通道中未能滞留的部分。由于强磁架与磁铁套筒均可按碎屑量增减，吸附容量随串接根数线性叠加，9-5/8\inch 井况需要更大容量时，可按同一公式增配下部环吸强磁架或串接工具，使组合容量满足 50\,L 的合同指标。
+
 \begin{figure}[H]
 	\centering
     \includegraphics[width=0.6\textwidth]{figure/chapter3/magnetic-adsorption-capacity.jpg}
@@ -891,23 +893,21 @@ $V_2$--磁性物质体积，m$^3$。
     \centering
     \caption{下部结构各部表面磁感应强度数据}
     \label{tab:magnetic_intensity}
-    \begin{tabularx}{.9\textwidth}{CCCC} % 第一列左对齐(l)，后三列居中(c)
+    \small
+    \setlength{\tabcolsep}{3pt}
+    \renewcommand{\arraystretch}{1.25}
+    \begin{tabularx}{\textwidth}{lCCC}
         \toprule
-        % 第一行：左侧标题 + 右侧跨3列的标题
         强磁工具结构 & \multicolumn{3}{c}{下部结构} \\
-        \midrule
-        % 第二行：具体的充磁类型分类
+        \cmidrule(lr){2-4}
         充磁类型 & 同向径向充磁 & 交叉径向充磁 & 周向充磁 \\
         \midrule
-        % 第三行：数据
         永磁体表面 & $0.5\sim 1.5\mathrm{T}$ & $0.7\sim 1.5\mathrm{T}$ & $1.3\sim 1.7\mathrm{T}$ \\
-        % 第四行：数据
         骨架沟槽表面 & $0.5\sim 3.5\mathrm{T}$ & $1.2\sim 3.5\mathrm{T}$ & $0.7\sim 3.5\mathrm{T}$ \\
         \bottomrule
     \end{tabularx}
+    \par\vspace{4pt}\parbox{\textwidth}{\small 注：综合比较三种充磁方式可知，下部结构宜选用交叉径向充磁方式，以使骨架沟槽表面的磁感应强度分布更均匀。}
 \end{table}
-
-\par\vspace{4pt}{\small 注：综合比较三种充磁方式可知，下部结构宜选用交叉径向充磁方式，以使骨架沟槽表面的磁感应强度分布更均匀。}
 
 \subsection{两种结构对强磁工具最大磁性分布的影响}
 
@@ -917,12 +917,12 @@ $V_2$--磁性物质体积，m$^3$。
 
 \begin{table}[htbp]
     \centering
-    \caption{强磁工具各部表面磁感应强度数据表}
+    \caption{强磁工具各部表面磁感应强度数据}
     \label{tab:strong_magnet_data}
-    % 设置列格式：第一列左对齐，其余居中。p{}用于控制长文本换行
     \renewcommand{\arraystretch}{1.25}
     \small
-    \begin{tabular}{lccccc}
+    \setlength{\tabcolsep}{3pt}
+    \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccccc@{}}
         \toprule
         % 第一行表头：上部结构(跨2列)，下部结构(跨3列)
         强磁工具结构 & \multicolumn{2}{c}{上部结构（侧吸）} & \multicolumn{3}{c}{下部结构（环吸）} \\
@@ -936,8 +936,8 @@ $V_2$--磁性物质体积，m$^3$。
         保护套表面 & $0.2\sim 0.7$ & $0.5\sim 0.9$ & -- & -- & -- \\
         骨架沟槽表面 & -- & -- & $0.5\sim 3.5$ & $1.2\sim 3.5$ & $0.7\sim 3.5$ \\
         \bottomrule
-    \end{tabular}
-    \par\vspace{4pt}{\small 注：表中磁感应强度的单位均为 $\mathrm{T}$。}
+    \end{tabular*}
+    \par\vspace{4pt}\parbox{\textwidth}{\small 注：表中磁感应强度的单位均为 $\mathrm{T}$。}
 \end{table}
 
 由强磁工具的上、下部结构在不同充磁方向下的各部位表面磁场数据得出，对于上部结构，由于其结构影响T型骨架和圆形骨架上的磁场分布差异较大，T型骨架上场强大于圆形骨架上的场强，且不锈钢保护套会造成永磁体表面磁场衰减，改变永磁体充磁方向后磁场分布仍呈现此情况；对于下部结构，不同的充磁方向对其表面磁场分布影响很大，永磁体采用交叉径向充磁时，工具永磁体和骨架的表面磁场分布均匀。综上所述，采用交叉径向充磁的环吸强磁工具结构的表面磁场分布均匀，易于强磁工具在井筒内的大面积吸附工作。
@@ -1124,10 +1124,10 @@ $V_2$--磁性物质体积，m$^3$。
 \subsubsection{流动液体中的铁屑吸附试验}
 将清洁后的工具安装在试验管段内，在规定流量和移动条件下定量加入铁屑。达到规定时间或行程后停止加屑，结束本阶段运行。采用带屑工具称重并扣除清洁工具质量的方法，测定已吸附的铁屑质量；称重采用相同排液条件。分别收集流出的铁屑及管段内未吸附的铁屑，称重并核对投入总量。铁屑吸附比例按式\eqref{eq:eval-adsorb}计算：
 \begin{equation}
-	\eta_r=\frac{m_c}{m_{in}}\times 100\%
+	\eta_r=\frac{m_c}{m_{\mathrm{in}}}\times 100\%
 	\label{eq:eval-adsorb}
 \end{equation}
-式中，$\eta_r$--铁屑吸附比例，\%；$m_c$--吸附阶段结束时工具吸附的铁屑质量，g；$m_{in}$--实际进入试验管段的铁屑总质量，g，且$m_{in}>0$。同一批铁屑重复循环时，投入质量只计一次。按粒径分组计算时，分子和分母均取该组质量。
+式中，$\eta_r$--铁屑吸附比例，\%；$m_c$--吸附阶段结束时工具吸附的铁屑质量，g；$m_{\mathrm{in}}$--实际进入试验管段的铁屑总质量，g，且$m_{\mathrm{in}}>0$。同一批铁屑重复循环时，投入质量只计一次。按粒径分组计算时，分子和分母均取该组质量。
 
 比较流量或铁屑粒径的影响时，投入质量、运行时间和安装方式保持一致。吸附比例用于评价工具从含铁屑液体中吸附铁屑的能力；保留试验以本阶段已吸附的铁屑为对象，按下述步骤另行评价。
 

@@ -1,0 +1,35 @@
+\documentclass[12pt]{ctexart}
+\usepackage{amsmath,amssymb}
+\pagestyle{empty}
+\begin{document}
+\begin{equation}
+\frac{\mathrm{d}^2 x}{\mathrm{d}t^2}-C_1\left(\frac{\mathrm{d}x}{\mathrm{d}t}\right)^2 +(C_2 x+C_3)\frac{\mathrm{d}x}{\mathrm{d}t}+C_9 x +C_{10}=0
+\end{equation}
+
+\begin{equation}
+C_9 = \frac{1}{\rho_\mathrm{f} V}
+\left\{
+K + \pi g \delta \rho_\mathrm{w} r_1
++ \frac{\Delta P_{\mathrm{close}}}{l_1}
+\left[ A_1 + \pi (r_1 + r_2)\delta \right]
+\right\}
+\end{equation}
+
+把四个阶段活塞的运动微分方程联立：
+\begin{equation}
+\left\{
+\begin{aligned}
+\frac{\mathrm{d}^2 x}{\mathrm{d}t^2} + C_1 \left(\frac{\mathrm{d}x}{\mathrm{d}t}\right)^2 + (C_2 x + C_3)\frac{\mathrm{d}x}{\mathrm{d}t} + C_4 x + C_5 &= 0 \\
+\frac{\mathrm{d}^2 x}{\mathrm{d}t^2} + C_1 \left(\frac{\mathrm{d}x}{\mathrm{d}t}\right)^2 + (C_2 x + C_3)\frac{\mathrm{d}x}{\mathrm{d}t} + C_4 x + C_6 &= 0 \\
+\frac{\mathrm{d}^2 x}{\mathrm{d}t^2} - C_1 \left(\frac{\mathrm{d}x}{\mathrm{d}t}\right)^2 + (C_2 x + C_3)\frac{\mathrm{d}x}{\mathrm{d}t} + C_7 x + C_8 &= 0 \\
+\frac{\mathrm{d}^2 x}{\mathrm{d}t^2} - C_1 \left(\frac{\mathrm{d}x}{\mathrm{d}t}\right)^2 + (C_2 x + C_3)\frac{\mathrm{d}x}{\mathrm{d}t} + C_9 x + C_{10} &= 0
+\end{aligned}
+\right.
+\end{equation}
+
+\begin{equation}
+Q_\mathrm{n}=C_\mathrm{d}A_\mathrm{n}\sqrt{\frac{2\left[P(t)-P_{\mathrm{out}}\right]}{\rho_\mathrm{w}}},
+\qquad
+\Delta P_{\mathrm{open}}=\frac{\rho_\mathrm{w} Q^2}{2\left(C_\mathrm{d} A_\mathrm{n} + C_\mathrm{dh} A_\mathrm{h}\right)^2}
+\end{equation}
+\end{document}

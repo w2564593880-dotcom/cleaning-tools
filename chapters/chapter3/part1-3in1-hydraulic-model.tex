@@ -109,7 +109,7 @@ $Q_\mathrm{n}$--节流排量，$\mathrm{m^3/h}$。
 
 根据流体力学中的薄壁小孔流出模型，流经节流喷嘴的流量$Q_n$与缸内外压差$P(t)-P_{\mathrm{out}}$的关系为
 \begin{equation}
-	Q_\mathrm{n}=C_\mathrm{d}A_\mathrm{n}\sqrt{\frac{2\left[P(t)-P_{\mathrm{out}}\right]}{\rho_w}}
+	Q_\mathrm{n}=C_\mathrm{d}A_\mathrm{n}\sqrt{\frac{2\left[P(t)-P_{\mathrm{out}}\right]}{\rho_\mathrm{w}}}
 \end{equation}
 式中，$C_\mathrm{d}$--喷嘴的流量系数；
 
@@ -125,7 +125,7 @@ $\rho_\mathrm{w}$--流体密度，$\mathrm{kg/m^3}$。
 
 液压驱动力：
 \begin{equation}
-	\left(P(t)-P_{\mathrm{out}}\right)\cdot A_1=\frac{A_1\rho_2}{2C_d^2A_n^2}Q^2
+	\left(P(t)-P_{\mathrm{out}}\right)\cdot A_1=\frac{A_1\rho_\mathrm{w}}{2C_\mathrm{d}^2A_\mathrm{n}^2}Q^2
 \end{equation}
 取活塞初始静止位置为原点，其向下运动方向为正。活塞蓄能阶段的运动微分方程为：
 \begin{equation}
@@ -134,18 +134,18 @@ $\rho_\mathrm{w}$--流体密度，$\mathrm{kg/m^3}$。
 
 式中，$C_1$--非线性阻力系数，物体在流体中高速运动时，会产生与速度平方成正比的阻力：
 \begin{equation}
-	C_1=\frac{C_DA_2\rho_w}{2V\rho_f}
+	C_1=\frac{C_\mathrm{D}A_2\rho_\mathrm{w}}{2V\rho_\mathrm{f}}
 \end{equation}
 $C_2$与$C_3$为粘性摩擦力阻尼，活塞与缸体之间存在微小的环空狭缝，当活塞运动时，流体在狭缝中产生剪切流动，这个摩擦力与运动速度成正比
 \begin{equation}
-	C_2=-\frac{2\mu\pi r_1}{\rho_f V\delta}
+	C_2=-\frac{2\mu\pi r_1}{\rho_\mathrm{f} V\delta}
 \end{equation}
 \begin{equation}
-	C_3=\frac{2\mu\pi\left(l_1r_1+l_2r_2\right)}{\rho_f V \delta}
+	C_3=\frac{2\mu\pi\left(l_1r_1+l_2r_2\right)}{\rho_\mathrm{f} V \delta}
 \end{equation}
 $C_4$为弹簧刚度与静水压恢复项：
 \begin{equation}
-	C_4=\frac{K}{\rho_f V}-\frac{\pi r_1 g \delta \rho_w}{\rho_f V}
+	C_4=\frac{K}{\rho_\mathrm{f} V}-\frac{\pi r_1 g \delta \rho_\mathrm{w}}{\rho_\mathrm{f} V}
 \end{equation}
  $C_5$为常数驱动力项，不随时间、位移和速度改变：
  %这儿没写完
@@ -154,11 +154,11 @@ $C_4$为弹簧刚度与静水压恢复项：
 
 $r_2$--活塞腔内径，m；
 
-$C_D$--量纲阻力系数（随物体的形状和雷诺数而变，流体作用于流体的阻力大小与其成正比）；
+$C_\mathrm{D}$--量纲阻力系数（随物体的形状和雷诺数而变，流体作用于流体的阻力大小与其成正比）；
 
-$\rho_w$--流体密度，kg/m$^3$；
+$\rho_\mathrm{w}$--流体密度，kg/m$^3$；
 
-$\rho_f$--活塞密度，kg/m$^3$；
+$\rho_\mathrm{f}$--活塞密度，kg/m$^3$；
 
 $K$--弹簧刚度，N/m；
 
@@ -181,10 +181,10 @@ $g$--重力加速度，m/s$^2$。
 
  式中：
  \begin{equation}\label{eq:C6}
-C_6=\frac{1}{\rho_f V}
+C_6=\frac{1}{\rho_\mathrm{f} V}
 \left[
 \begin{aligned}
-&\pi\delta \frac{\rho_w}{2C_d^2 A_n^2}Q^2(r_1+r_2)-(\rho_w-\rho_f)Vg+\pi g\delta\rho_w(r_2 l_2 + r_1 l_2)\\
+&\pi\delta \frac{\rho_\mathrm{w}}{2C_\mathrm{d}^2 A_\mathrm{n}^2}Q^2(r_1+r_2)-(\rho_\mathrm{w}-\rho_\mathrm{f})Vg+\pi g\delta\rho_\mathrm{w}(r_2 l_2 + r_1 l_2)\\
 &-\Delta P_{\mathrm{open}} A_1
 \end{aligned}
 \right]
@@ -192,10 +192,10 @@ C_6=\frac{1}{\rho_f V}
 
 
  
- 其中：当活塞位移到侧向出水流孔打开时，此时流体有了两条并行的通道：节流喷嘴$A_n$和侧向出水流孔（设其流通面积为$A_h$）。由于总泄流面积增加，系统压力瞬间卸载，导致压差下降：
+ 其中：当活塞位移到侧向出水流孔打开时，此时流体有了两条并行的通道：节流喷嘴$A_\mathrm{n}$和侧向出水流孔（设其流通面积为$A_\mathrm{h}$）。由于总泄流面积增加，系统压力瞬间卸载，导致压差下降：
  %这里缺一个方程liu
  \begin{equation}\label{eq:deltaP_open}
-\Delta P_{\mathrm{open}}=\frac{\rho_w Q^2}{2\left(C_d A_n + C_{dh} A_h\right)^2}
+\Delta P_{\mathrm{open}}=\frac{\rho_\mathrm{w} Q^2}{2\left(C_\mathrm{d} A_\mathrm{n} + C_\mathrm{dh} A_\mathrm{h}\right)^2}
 \end{equation}
 
  活塞喷射阶段的运动微分方程为：
@@ -206,15 +206,15 @@ C_6=\frac{1}{\rho_f V}
 
   式中：
   \begin{equation}\label{eq:C7}
-C_7=\frac{K+\pi r_1 g \delta \rho_w}{\rho_f V}
+C_7=\frac{K+\pi r_1 g \delta \rho_\mathrm{w}}{\rho_\mathrm{f} V}
 \end{equation}
 
 
   \begin{equation}\label{eq:C8}
-C_8 = -\frac{1}{\rho_f V}
+C_8 = -\frac{1}{\rho_\mathrm{f} V}
 \left[
 \begin{aligned}
-&\pi g \delta \rho_w (r_2 l_2 + r_1 l_2) + \pi \delta \frac{\rho_w}{2C_d^2 A_n^2} Q^2 (r_1 + r_2) + (\rho_w - \rho_f) V g \\
+&\pi g \delta \rho_\mathrm{w} (r_2 l_2 + r_1 l_2) + \pi \delta \frac{\rho_\mathrm{w}}{2C_\mathrm{d}^2 A_\mathrm{n}^2} Q^2 (r_1 + r_2) + (\rho_\mathrm{w} - \rho_\mathrm{f}) V g \\
 &- \Delta P_{\mathrm{open}} A_1
 \end{aligned}
 \right]
@@ -229,21 +229,21 @@ C_8 = -\frac{1}{\rho_f V}
 
 式中：
 \begin{equation}\label{eq:C9}
-C_9 = \frac{1}{\rho_f V}
+C_9 = \frac{1}{\rho_\mathrm{f} V}
 \left\{
-K + \pi g \delta \rho_w r_1
+K + \pi g \delta \rho_\mathrm{w} r_1
 + \frac{\Delta P_{\mathrm{close}}}{l_1}
 \left[ A_1 + \pi (r_1 + r_2)\delta \right]
 \right\}
 \end{equation}
 
 \begin{equation}\label{eq:C10}
-C_{10} = -\frac{1}{\rho_f V}
+C_{10} = -\frac{1}{\rho_\mathrm{f} V}
 \left[
-\pi\delta \frac{\rho_w}{2C_d^2 A_n^2} Q^2 (r_1+r_2)
-+ \pi g \delta \rho_w (r_1 l_2 + r_2 l_2)
-+ (\rho_w-\rho_f) V g
-+ \frac{A_1 \rho_w}{2C_d^2 A_n^2} Q^2
+\pi\delta \frac{\rho_\mathrm{w}}{2C_\mathrm{d}^2 A_\mathrm{n}^2} Q^2 (r_1+r_2)
++ \pi g \delta \rho_\mathrm{w} (r_1 l_2 + r_2 l_2)
++ (\rho_\mathrm{w}-\rho_\mathrm{f}) V g
++ \frac{A_1 \rho_\mathrm{w}}{2C_\mathrm{d}^2 A_\mathrm{n}^2} Q^2
 \right]
 \end{equation}
 
@@ -252,10 +252,10 @@ C_{10} = -\frac{1}{\rho_f V}
 \begin{equation}
 \left\{
 \begin{aligned}
-\frac{d^2 x}{dt^2} + C_1 \left(\frac{dx}{dt}\right)^2 + (C_2 x + C_3)\frac{dx}{dt} + C_4 x + C_5 &= 0 \\
-\frac{d^2 x}{dt^2} + C_1 \left(\frac{dx}{dt}\right)^2 + (C_2 x + C_3)\frac{dx}{dt} + C_4 x + C_6 &= 0 \\
-\frac{d^2 x}{dt^2} - C_1 \left(\frac{dx}{dt}\right)^2 + (C_2 x + C_3)\frac{dx}{dt} + C_7 x + C_8 &= 0 \\
-\frac{d^2 x}{dt^2} - C_1 \left(\frac{dx}{dt}\right)^2 + (C_2 x + C_3)\frac{dx}{dt} + C_9 x + C_{10} &= 0
+\frac{\mathrm{d}^2 x}{\mathrm{d}t^2} + C_1 \left(\frac{\mathrm{d}x}{\mathrm{d}t}\right)^2 + (C_2 x + C_3)\frac{\mathrm{d}x}{\mathrm{d}t} + C_4 x + C_5 &= 0 \\
+\frac{\mathrm{d}^2 x}{\mathrm{d}t^2} + C_1 \left(\frac{\mathrm{d}x}{\mathrm{d}t}\right)^2 + (C_2 x + C_3)\frac{\mathrm{d}x}{\mathrm{d}t} + C_4 x + C_6 &= 0 \\
+\frac{\mathrm{d}^2 x}{\mathrm{d}t^2} - C_1 \left(\frac{\mathrm{d}x}{\mathrm{d}t}\right)^2 + (C_2 x + C_3)\frac{\mathrm{d}x}{\mathrm{d}t} + C_7 x + C_8 &= 0 \\
+\frac{\mathrm{d}^2 x}{\mathrm{d}t^2} - C_1 \left(\frac{\mathrm{d}x}{\mathrm{d}t}\right)^2 + (C_2 x + C_3)\frac{\mathrm{d}x}{\mathrm{d}t} + C_9 x + C_{10} &= 0
 \end{aligned}
 \right.
 \end{equation}

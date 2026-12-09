@@ -1,0 +1,52 @@
+\documentclass[12pt]{ctexart}
+\usepackage{amsmath,amssymb,booktabs,tabularx}
+\newcolumntype{C}{>{\centering\arraybackslash}X}
+\pagestyle{empty}
+\begin{document}
+\noindent 正文宽度参照文字正文正文正文正文正文正文正文正文正文正文正文正文正文正文。
+
+\begin{table}[htbp]
+    \centering
+    \caption{下部结构各部表面磁感应强度数据}
+    \label{tab:magnetic_intensity}
+    \small
+    \setlength{\tabcolsep}{3pt}
+    \renewcommand{\arraystretch}{1.25}
+    \begin{tabularx}{\textwidth}{lCCC}
+        \toprule
+        强磁工具结构 & \multicolumn{3}{c}{下部结构} \\
+        \cmidrule(lr){2-4}
+        充磁类型 & 同向径向充磁 & 交叉径向充磁 & 周向充磁 \\
+        \midrule
+        永磁体表面 & $0.5\sim 1.5\mathrm{T}$ & $0.7\sim 1.5\mathrm{T}$ & $1.3\sim 1.7\mathrm{T}$ \\
+        骨架沟槽表面 & $0.5\sim 3.5\mathrm{T}$ & $1.2\sim 3.5\mathrm{T}$ & $0.7\sim 3.5\mathrm{T}$ \\
+        \bottomrule
+    \end{tabularx}
+    \par\vspace{4pt}\parbox{\textwidth}{\small 注：综合比较三种充磁方式可知，下部结构宜选用交叉径向充磁方式，以使骨架沟槽表面的磁感应强度分布更均匀。}
+\end{table}
+
+\begin{table}[htbp]
+    \centering
+    \caption{强磁工具各部表面磁感应强度数据}
+    \label{tab:strong_magnet_data}
+    \renewcommand{\arraystretch}{1.25}
+    \small
+    \setlength{\tabcolsep}{3pt}
+    \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccccc@{}}
+        \toprule
+        % 第一行表头：上部结构(跨2列)，下部结构(跨3列)
+        强磁工具结构 & \multicolumn{2}{c}{上部结构（侧吸）} & \multicolumn{3}{c}{下部结构（环吸）} \\
+        \cmidrule(r){2-3} \cmidrule(l){4-6}
+        % 第二行表头：具体的充磁类型
+        测量部位 & 径向充磁 & 周向充磁 & 同向径向充磁 & 交叉径向充磁 & 周向充磁 \\
+        \midrule
+        永磁体表面 & $0.5\sim 1.5$ & $0.6\sim 1.3$ & $0.5\sim 1.5$ & $0.7\sim 1.5$ & $1.3\sim 1.7$ \\
+        T型骨架表面 & $0.6\sim 1.4$ & $0.4\sim 1.3$ & -- & -- & -- \\
+        圆形骨架表面 & $0\sim 0.3$ & $0.3\sim 0.8$ & -- & -- & -- \\
+        保护套表面 & $0.2\sim 0.7$ & $0.5\sim 0.9$ & -- & -- & -- \\
+        骨架沟槽表面 & -- & -- & $0.5\sim 3.5$ & $1.2\sim 3.5$ & $0.7\sim 3.5$ \\
+        \bottomrule
+    \end{tabular*}
+    \par\vspace{4pt}\parbox{\textwidth}{\small 注：表中磁感应强度的单位均为 $\mathrm{T}$。}
+\end{table}
+\end{document}

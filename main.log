@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.7.6)  9 DEC 2026 16:16
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.7.6)  10 DEC 2026 09:53
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -2635,11 +2635,6 @@ Overfull \hbox (1.33449pt too wide) in paragraph at lines 64--65
 \TU/SimSun(0)/m/n/12.045 工 作 管 柱 过 滤 器，|  同 类 型 工 具 还 有 威 德 福 公 司 的 \TU/TeXGyreTermesX(0)/m/n/12.045 MK3 \TU/SimSun(0)/m/n/12.045 型 \TU/TeXGyreTermesX(0)/m/n/12.045 Clearmax \TU/SimSun(0)/m/n/12.045 过 滤 工 具。| \TU/TeXGyreTermesX(0)/m/n/12.045 MUDGARD
  []
 
-
-Underfull \hbox (badness 10000) in paragraph at lines 93--93
-[]|\TU/SimSun(0)/m/n/9.03374 内 通 径 按 套 管 规 格 系 列 化 设 计，| \TU/TeXGyreTermesX(0)/m/n/9.03374 7[]\TU/SimSun(0)/m/n/9.03374 规 格 为
- []
-
 File: figure/chapter3/mudgard-filter-tool.png Graphic file (type bmp)
 <figure/chapter3/mudgard-filter-tool.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
@@ -2662,17 +2657,17 @@ File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [193]
-Overfull \hbox (5.96576pt too wide) in paragraph at lines 278--279
+Overfull \hbox (5.96576pt too wide) in paragraph at lines 279--280
 \TU/SimSun(0)/m/n/12.045 头、| \TU/TeXGyreTermesX(0)/m/n/12.045 GLGJ70013A–\TU/SimSun(0)/m/n/12.045 滤 出 接 头、| \TU/TeXGyreTermesX(0)/m/n/12.045 GLGJ70015A–\TU/SimSun(0)/m/n/12.045 下 接 头 技 术 要 求：|  调 质 后 屈 服 强 度 $\OMS/cmsy/m/n/12.045 ^^U \OT1/cmr/m/n/12.045 930$\TU/TeXGyreTermesX(0)/m/n/12.045 MPa\TU/SimSun(0)/m/n/12.045 ） ；| 
  []
 
 
-Overfull \hbox (29.86958pt too wide) in paragraph at lines 280--281
+Overfull \hbox (29.86958pt too wide) in paragraph at lines 281--282
 []$\OML/cmm/m/it/12.045 D$\TU/TeXGyreTermesX(0)/m/n/12.045 —\TU/SimSun(0)/m/n/12.045 危 险 截 面 外 径，| \TU/TeXGyreTermesX(0)/m/n/12.045 mm |\TU/SimSun(0)/m/n/12.045 （与 抗 拉 校 核 各 受 力 件 取 值 相 同：|  图 号 \TU/TeXGyreTermesX(0)/m/n/12.045 GLGJ70001A\TU/SimSun(0)/m/n/12.045 、| \TU/TeXGyreTermesX(0)/m/n/12.045 GLGJ70002A\TU/SimSun(0)/m/n/12.045 、|
  []
 
 
-Overfull \hbox (25.87804pt too wide) in paragraph at lines 282--283
+Overfull \hbox (25.87804pt too wide) in paragraph at lines 283--284
 []$\OML/cmm/m/it/12.045 d$\TU/TeXGyreTermesX(0)/m/n/12.045 —\TU/SimSun(0)/m/n/12.045 危 险 截 面 内 径，| \TU/TeXGyreTermesX(0)/m/n/12.045 mm |\TU/SimSun(0)/m/n/12.045 （与 抗 拉 校 核 各 受 力 件 取 值 相 同：|  图 号 \TU/TeXGyreTermesX(0)/m/n/12.045 GLGJ70001A\TU/SimSun(0)/m/n/12.045 、| \TU/TeXGyreTermesX(0)/m/n/12.045 GLGJ70002A\TU/SimSun(0)/m/n/12.045 、|
  []
 
@@ -2682,14 +2677,14 @@ File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [195]
-Overfull \hbox (8.4669pt too wide) in paragraph at lines 365--366
+Overfull \hbox (8.4669pt too wide) in paragraph at lines 366--367
 []|\TU/SimSun(0)/m/n/12.045 （\TU/TeXGyreTermesX(0)/m/n/12.045 1\TU/SimSun(0)/m/n/12.045 ）|  滤 进 接 头 受 拉。|  施 加 的 拉 力 小 于 该 接 头 按 理 论 校 核 所 得 的 最 小 许 用 拉 力 \TU/TeXGyreTermesX(0)/m/n/12.045 2184.4kN
  []
 
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
 [196]
-Overfull \hbox (14.4894pt too wide) in paragraph at lines 369--370
+Overfull \hbox (14.4894pt too wide) in paragraph at lines 370--371
 []|\TU/SimSun(0)/m/n/12.045 （\TU/TeXGyreTermesX(0)/m/n/12.045 3\TU/SimSun(0)/m/n/12.045 ）|  滤 出 接 头 受 拉。|  施 加 的 拉 力 小 于 该 接 头 按 理 论 校 核 所 得 的 最 小 许 用 拉 力 \TU/TeXGyreTermesX(0)/m/n/12.045 1974.94kN
  []
 
@@ -2708,7 +2703,7 @@ File: figure/simulation/lvjinniuju.png Graphic file (type bmp)
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
 [197]
-Overfull \hbox (13.17313pt too wide) in paragraph at lines 431--432
+Overfull \hbox (13.17313pt too wide) in paragraph at lines 432--433
 []$\OML/cmm/m/it/12.045 L$\TU/TeXGyreTermesX(0)/m/n/12.045 —\TU/SimSun(0)/m/n/12.045 过 滤 腔 长 度，| \TU/TeXGyreTermesX(0)/m/n/12.045 mm |\TU/SimSun(0)/m/n/12.045 （取 \TU/TeXGyreTermesX(0)/m/n/12.045 4864.56mm\TU/SimSun(0)/m/n/12.045 ，|  图 号 \TU/TeXGyreTermesX(0)/m/n/12.045 GLGJ70012A–\TU/SimSun(0)/m/n/12.045 加 长 过 滤 套 筒、| \TU/TeXGyreTermesX(0)/m/n/12.045 GLGJ70021A–
  []
 

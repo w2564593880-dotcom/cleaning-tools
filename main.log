@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.7.6)  10 DEC 2026 10:04
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.7.6)  14 DEC 2026 14:32
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1833,10 +1833,12 @@ File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 [60]
 File: figure/chapter2/bed-position-VS-flow-rate-inclined-section.png Graphic file (type bmp)
 <figure/chapter2/bed-position-VS-flow-rate-inclined-section.png>
+File: figure/chapter2/bed-area-ratio-VS-time.png Graphic file (type bmp)
+<figure/chapter2/bed-area-ratio-VS-time.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [61]
-Overfull \hbox (22.62262pt too wide) in paragraph at lines 124--134
+Overfull \hbox (22.62262pt too wide) in paragraph at lines 131--141
  [][] 
  []
 
@@ -2471,7 +2473,7 @@ File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [160]
-Overfull \hbox (21.97173pt too wide) in paragraph at lines 265--266
+Overfull \hbox (21.97173pt too wide) in paragraph at lines 266--267
 []$\OML/cmm/m/it/12.045 d$\TU/TeXGyreTermesX(0)/m/n/12.045 –\TU/SimSun(0)/m/n/12.045 危 险 截 面 内 径，|  取 与 内 螺 纹 配 合 的 外 螺 纹 小 径 $\OML/cmm/m/it/12.045 d \OT1/cmr/m/n/12.045 = 70\OML/cmm/m/it/12.045 :\OT1/cmr/m/n/12.045 30 []$ |\TU/SimSun(0)/m/n/12.045 （参 见 图 纸 \TU/TeXGyreTermesX(0)/m/n/12.045 DQC700003A–
  []
 
@@ -2491,11 +2493,11 @@ File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [164]
-File: figure/chapter3/magnetic-adsorption-capacity.jpg Graphic file (type bmp)
-<figure/chapter3/magnetic-adsorption-capacity.jpg>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [165]
+File: figure/chapter3/magnetic-adsorption-capacity.jpg Graphic file (type bmp)
+<figure/chapter3/magnetic-adsorption-capacity.jpg>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [166]
@@ -2512,11 +2514,14 @@ File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [169]
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [170]
 File: figure/chapter3/magnet-configuration-upper-sub.png Graphic file (type bmp)
 <figure/chapter3/magnet-configuration-upper-sub.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [170]
+ [171]
 File: figure/chapter3/radial-magnetization-in-upper-sub.png Graphic file (type bmp)
 <figure/chapter3/radial-magnetization-in-upper-sub.png>
 File: figure/chapter3/circumferencial-magnetization-in-upper-sub.png Graphic file (type bmp)
@@ -2525,20 +2530,17 @@ File: figure/chapter3/boundary-condition-upper-sub.png Graphic file (type bmp)
 <figure/chapter3/boundary-condition-upper-sub.png>
 File: figure/chapter3/mesh-upper-sub.png Graphic file (type bmp)
 <figure/chapter3/mesh-upper-sub.png>
-File: figure/research4-6/cosl-header.png Graphic file (type bmp)
-<figure/research4-6/cosl-header.png>
- [171]
 File: figure/chapter3/magnetic-vector-distribution-upper-sub.png Graphic file (type bmp)
 <figure/chapter3/magnetic-vector-distribution-upper-sub.png>
 File: figure/chapter3/contour-magnetic-field-upper-sub.png Graphic file (type bmp)
 <figure/chapter3/contour-magnetic-field-upper-sub.png>
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [172]
 File: figure/chapter3/magnetic-vector-distribution-upper-sub-circum-magnatization.png Graphic file (type bmp)
 <figure/chapter3/magnetic-vector-distribution-upper-sub-circum-magnatization.png>
 File: figure/chapter3/contour-magnetic-field-upper-sub-circum-magnatization.png Graphic file (type bmp)
 <figure/chapter3/contour-magnetic-field-upper-sub-circum-magnatization.png>
-File: figure/research4-6/cosl-header.png Graphic file (type bmp)
-<figure/research4-6/cosl-header.png>
- [172]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [173]
@@ -2602,23 +2604,22 @@ Overfull \hbox (46.74313pt too wide) in paragraph at lines 35--36
 []\TU/SimSun(0)/m/n/12.045 抗 扭 工 况 无 需 作 \TU/TeXGyreTermesX(0)/m/n/12.045 Goodman \TU/SimSun(0)/m/n/12.045 折 算：| $\OML/cmm/m/it/12.045 ^^[[] \OT1/cmr/m/n/12.045 = 0$\TU/SimSun(0)/m/n/12.045 ，| $\OML/cmm/m/it/12.045 ^^[[] \OT1/cmr/m/n/12.045 = \OML/cmm/m/it/12.045 ^^[[] \OT1/cmr/m/n/12.045 = 597\OML/cmm/m/it/12.045 :\OT1/cmr/m/n/12.045 7$\TU/TeXGyreTermesX(0)/m/n/12.045 MPa\TU/SimSun(0)/m/n/12.045 ，| $\OML/cmm/m/it/12.045 N \OT1/cmr/m/n/12.045 = (4 512\OML/cmm/m/it/12.045 :\OT1/cmr/m/n/12.045 7/597\OML/cmm/m/it/12.045 :\OT1/cmr/m/n/12.045 7)[] =
  []
 
-)
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [182]
+[182])
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [183]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [184]) (./chapters/chapter3/part3-magnetictool-magnet-performance.tex
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [185]
 File: figure/chapter3/magnet-test-rig-labeled.png Graphic file (type bmp)
 <figure/chapter3/magnet-test-rig-labeled.png>
 File: figure/chapter3/magnet-test-rig-photo.png Graphic file (type bmp)
 <figure/chapter3/magnet-test-rig-photo.png>
-File: figure/research4-6/cosl-header.png Graphic file (type bmp)
-<figure/research4-6/cosl-header.png>
- [185]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [186]
@@ -2635,11 +2636,11 @@ Overfull \hbox (1.33449pt too wide) in paragraph at lines 64--65
 \TU/SimSun(0)/m/n/12.045 工 作 管 柱 过 滤 器，|  同 类 型 工 具 还 有 威 德 福 公 司 的 \TU/TeXGyreTermesX(0)/m/n/12.045 MK3 \TU/SimSun(0)/m/n/12.045 型 \TU/TeXGyreTermesX(0)/m/n/12.045 Clearmax \TU/SimSun(0)/m/n/12.045 过 滤 工 具。| \TU/TeXGyreTermesX(0)/m/n/12.045 MUDGARD
  []
 
-File: figure/chapter3/mudgard-filter-tool.png Graphic file (type bmp)
-<figure/chapter3/mudgard-filter-tool.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
 [189]
+File: figure/chapter3/mudgard-filter-tool.png Graphic file (type bmp)
+<figure/chapter3/mudgard-filter-tool.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [190]
@@ -2650,13 +2651,13 @@ File: figure/chapter3/dwg-filter-b.png Graphic file (type bmp)
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [191]
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [192]
 Missing character: There is no Ⅵ (U+2165) in font [TeXGyreTermesX-Regular.otf]/OT:script=latn;language=dflt;-ss05;+tnum;+lnum;mapping=tex-text;!
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
-[192]
-File: figure/research4-6/cosl-header.png Graphic file (type bmp)
-<figure/research4-6/cosl-header.png>
- [193]
+[193]
 Overfull \hbox (5.96576pt too wide) in paragraph at lines 279--280
 \TU/SimSun(0)/m/n/12.045 头、| \TU/TeXGyreTermesX(0)/m/n/12.045 GLGJ70013A–\TU/SimSun(0)/m/n/12.045 滤 出 接 头、| \TU/TeXGyreTermesX(0)/m/n/12.045 GLGJ70015A–\TU/SimSun(0)/m/n/12.045 下 接 头 技 术 要 求：|  调 质 后 屈 服 强 度 $\OMS/cmsy/m/n/12.045 ^^U \OT1/cmr/m/n/12.045 930$\TU/TeXGyreTermesX(0)/m/n/12.045 MPa\TU/SimSun(0)/m/n/12.045 ） ；| 
  []
@@ -2666,28 +2667,31 @@ Overfull \hbox (29.86958pt too wide) in paragraph at lines 281--282
 []$\OML/cmm/m/it/12.045 D$\TU/TeXGyreTermesX(0)/m/n/12.045 —\TU/SimSun(0)/m/n/12.045 危 险 截 面 外 径，| \TU/TeXGyreTermesX(0)/m/n/12.045 mm |\TU/SimSun(0)/m/n/12.045 （与 抗 拉 校 核 各 受 力 件 取 值 相 同：|  图 号 \TU/TeXGyreTermesX(0)/m/n/12.045 GLGJ70001A\TU/SimSun(0)/m/n/12.045 、| \TU/TeXGyreTermesX(0)/m/n/12.045 GLGJ70002A\TU/SimSun(0)/m/n/12.045 、|
  []
 
-
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+[194]
 Overfull \hbox (25.87804pt too wide) in paragraph at lines 283--284
 []$\OML/cmm/m/it/12.045 d$\TU/TeXGyreTermesX(0)/m/n/12.045 —\TU/SimSun(0)/m/n/12.045 危 险 截 面 内 径，| \TU/TeXGyreTermesX(0)/m/n/12.045 mm |\TU/SimSun(0)/m/n/12.045 （与 抗 拉 校 核 各 受 力 件 取 值 相 同：|  图 号 \TU/TeXGyreTermesX(0)/m/n/12.045 GLGJ70001A\TU/SimSun(0)/m/n/12.045 、| \TU/TeXGyreTermesX(0)/m/n/12.045 GLGJ70002A\TU/SimSun(0)/m/n/12.045 、|
  []
 
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
-[194]
+[195]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [195]
+ [196]
 Overfull \hbox (8.4669pt too wide) in paragraph at lines 366--367
 []|\TU/SimSun(0)/m/n/12.045 （\TU/TeXGyreTermesX(0)/m/n/12.045 1\TU/SimSun(0)/m/n/12.045 ）|  滤 进 接 头 受 拉。|  施 加 的 拉 力 小 于 该 接 头 按 理 论 校 核 所 得 的 最 小 许 用 拉 力 \TU/TeXGyreTermesX(0)/m/n/12.045 2184.4kN
  []
 
-File: figure/research4-6/cosl-header.png Graphic file (type bmp)
-<figure/research4-6/cosl-header.png>
-[196]
+
 Overfull \hbox (14.4894pt too wide) in paragraph at lines 370--371
 []|\TU/SimSun(0)/m/n/12.045 （\TU/TeXGyreTermesX(0)/m/n/12.045 3\TU/SimSun(0)/m/n/12.045 ）|  滤 出 接 头 受 拉。|  施 加 的 拉 力 小 于 该 接 头 按 理 论 校 核 所 得 的 最 小 许 用 拉 力 \TU/TeXGyreTermesX(0)/m/n/12.045 1974.94kN
  []
 
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+[197]
 File: figure/chapter3/filter-outlet-sub.png Graphic file (type bmp)
 <figure/chapter3/filter-outlet-sub.png>
 File: figure/chapter3/filter-inlet-sub.png Graphic file (type bmp)
@@ -2702,17 +2706,14 @@ File: figure/simulation/lvjinniuju.png Graphic file (type bmp)
 <figure/simulation/lvjinniuju.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
-[197]
+ [198]
 Overfull \hbox (13.17313pt too wide) in paragraph at lines 432--433
 []$\OML/cmm/m/it/12.045 L$\TU/TeXGyreTermesX(0)/m/n/12.045 —\TU/SimSun(0)/m/n/12.045 过 滤 腔 长 度，| \TU/TeXGyreTermesX(0)/m/n/12.045 mm |\TU/SimSun(0)/m/n/12.045 （取 \TU/TeXGyreTermesX(0)/m/n/12.045 4864.56mm\TU/SimSun(0)/m/n/12.045 ，|  图 号 \TU/TeXGyreTermesX(0)/m/n/12.045 GLGJ70012A–\TU/SimSun(0)/m/n/12.045 加 长 过 滤 套 筒、| \TU/TeXGyreTermesX(0)/m/n/12.045 GLGJ70021A–
  []
 
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
-[198]
-File: figure/research4-6/cosl-header.png Graphic file (type bmp)
-<figure/research4-6/cosl-header.png>
- [199]
+[199]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [200]
@@ -2723,10 +2724,10 @@ File: figure/research4-6/cosl-header.png Graphic file (type bmp)
  [201] (./chapters/chapter3/part4-filter-fatigue.tex
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [202])
+ [202]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [203]
+ [203])
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [204]) (./chapters/chapter3/part5-variable-tool.tex
@@ -2763,6 +2764,9 @@ File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [208]
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [209]
 Overfull \hbox (9.05511pt too wide) in paragraph at lines 168--169
 []$\OML/cmm/m/it/12.045 D$\TU/TeXGyreTermesX(0)/m/n/12.045 –\TU/SimSun(0)/m/n/12.045 危 险 截 面 外 径，| \TU/TeXGyreTermesX(0)/m/n/12.045 mm |\TU/SimSun(0)/m/n/12.045 （取 值 与 抗 拉 校 核 相 同：|  刮 刀 心 轴 $\OML/cmm/m/it/12.045 D \OT1/cmr/m/n/12.045 = 62$\TU/TeXGyreTermesX(0)/m/n/12.045 mm\TU/SimSun(0)/m/n/12.045 ，|  图 号 \TU/TeXGyreTermesX(0)/m/n/12.045 BJG700004A
  []
@@ -2779,25 +2783,21 @@ Overfull \hbox (10.24507pt too wide) in paragraph at lines 170--171
 
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
-[209]
-File: figure/research4-6/cosl-header.png Graphic file (type bmp)
-<figure/research4-6/cosl-header.png>
- [210]
+[210]
 Overfull \hbox (21.61543pt too wide) in paragraph at lines 211--212
 []\TU/SimSun(0)/m/n/12.045 刮 壁 器 的 球 座 圆 周 设 计 \TU/TeXGyreTermesX(0)/m/n/12.045 4 \TU/SimSun(0)/m/n/12.045 组 剪 钉 参 与 剪 切  |（图 纸 \TU/TeXGyreTermesX(0)/m/n/12.045 BJG700015A–\TU/SimSun(0)/m/n/12.045 球 座 标 注 $\OT1/cmr/m/n/12.045 4 \OMS/cmsy/m/n/12.045 ^^B \OT1/cmr/m/n/12.045 4\OML/cmm/m/it/12.045 :\OT1/cmr/m/n/12.045 80 []/0$
  []
 
-
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+[211]
 Overfull \hbox (0.42993pt too wide) in paragraph at lines 231--233
 \TU/SimSun(0)/m/n/12.045 式 中，| $\OML/cmm/m/it/12.045 P[]$\TU/TeXGyreTermesX(0)/m/n/12.045 –\TU/SimSun(0)/m/n/12.045 激 活 工 具 所 需 的 最 小 泵 压，| \TU/TeXGyreTermesX(0)/m/n/12.045 MPa |\TU/SimSun(0)/m/n/12.045 （按 $\OML/cmm/m/it/12.045 P[] \OT1/cmr/m/n/12.045 = \OML/cmm/m/it/12.045 F[]\OT1/cmr/m/n/12.045 /\OML/cmm/m/it/12.045 A[]$ \TU/SimSun(0)/m/n/12.045 计 算，| $\OML/cmm/m/it/12.045 F[]$ \TU/SimSun(0)/m/n/12.045 取 上 式 所 得 \TU/TeXGyreTermesX(0)/m/n/12.045 19534.4N\TU/SimSun(0)/m/n/12.045 ） ；| 
  []
 
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
-[211]
-File: figure/research4-6/cosl-header.png Graphic file (type bmp)
-<figure/research4-6/cosl-header.png>
- [212]
+[212]
 Overfull \hbox (10.28947pt too wide) in paragraph at lines 285--286
 []$\OML/cmm/m/it/12.045 d$\TU/TeXGyreTermesX(0)/m/n/12.045 –\TU/SimSun(0)/m/n/12.045 连 杆 销 的 最 小 直 径，| \TU/TeXGyreTermesX(0)/m/n/12.045 mm |\TU/SimSun(0)/m/n/12.045 （取 \TU/TeXGyreTermesX(0)/m/n/12.045 10mm\TU/SimSun(0)/m/n/12.045 ，|  图 号 \TU/TeXGyreTermesX(0)/m/n/12.045 BJG700005A–\TU/SimSun(0)/m/n/12.045 活 动 座 铰 链 销、| \TU/TeXGyreTermesX(0)/m/n/12.045 BJG700007A–
  []
@@ -2805,6 +2805,9 @@ Overfull \hbox (10.28947pt too wide) in paragraph at lines 285--286
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
 [213]
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [214]
 File: figure/chapter3/part5/inner-pipe.png Graphic file (type bmp)
 <figure/chapter3/part5/inner-pipe.png>
 File: figure/simulation/guadaoxinzhou-lashen.png Graphic file (type bmp)
@@ -2817,10 +2820,10 @@ File: figure/chapter3/dwg-ggq-b.png Graphic file (type bmp)
 <figure/chapter3/dwg-ggq-b.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [214]
+ [215]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [215]
+ [216]
 Overfull \hbox (3.57924pt too wide) in paragraph at lines 384--385
 []\TU/SimSun(0)/m/n/12.045 本 可 变 径 刮 管 器 应 与 \TU/TeXGyreTermesX(0)/m/n/12.045 7[]\TU/SimSun(0)/m/n/12.045 及 以 上 其 它 刮 管 器 配 合 使 用；|  本 工 具 刮 刀 收 回 外 径 \TU/TeXGyreTermesX(0)/m/n/12.045 136mm\TU/SimSun(0)/m/n/12.045 、|
  []
@@ -2831,23 +2834,23 @@ File: figure/chapter3/part5/ggq95-workseq.png Graphic file (type bmp)
 <figure/chapter3/part5/ggq95-workseq.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
-[216]
+[217]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [217]
+ [218]
 File: figure/chapter3/part5/unsetup/ball.png Graphic file (type bmp)
 <figure/chapter3/part5/unsetup/ball.png>
 File: figure/chapter3/part5/unsetup/unsetup-satefy-screw.png Graphic file (type bmp)
 <figure/chapter3/part5/unsetup/unsetup-satefy-screw.png>
 File: figure/chapter3/part5/unsetup/unsetup-two-subs.png Graphic file (type bmp)
 <figure/chapter3/part5/unsetup/unsetup-two-subs.png>
-File: figure/research4-6/cosl-header.png Graphic file (type bmp)
-<figure/research4-6/cosl-header.png>
- [218]
 File: figure/chapter3/part5/unsetup/unsetup-fasten-parts.png Graphic file (type bmp)
 <figure/chapter3/part5/unsetup/unsetup-fasten-parts.png>
 File: figure/chapter3/part5/unsetup/rotary-lever-set.png Graphic file (type bmp)
 <figure/chapter3/part5/unsetup/rotary-lever-set.png>
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [219]
 File: figure/chapter3/part5/unsetup/end-links.png Graphic file (type bmp)
 <figure/chapter3/part5/unsetup/end-links.png>
 File: figure/chapter3/part5/unsetup/unsetup-scraper.png Graphic file (type bmp)
@@ -2858,13 +2861,13 @@ File: figure/chapter3/part5/unsetup/unsetup-inner-pipe.png Graphic file (type bm
 <figure/chapter3/part5/unsetup/unsetup-inner-pipe.png>
 File: figure/chapter3/part5/unsetup/unsetup-ball-and-seat.png Graphic file (type bmp)
 <figure/chapter3/part5/unsetup/unsetup-ball-and-seat.png>
-File: figure/research4-6/cosl-header.png Graphic file (type bmp)
-<figure/research4-6/cosl-header.png>
- [219]
 File: figure/chapter3/part5/unsetup/reseting-assembly.png Graphic file (type bmp)
 <figure/chapter3/part5/unsetup/reseting-assembly.png>
 File: figure/chapter3/part5/unsetup/resetting-assembly-unsetup.png Graphic file (type bmp)
 <figure/chapter3/part5/unsetup/resetting-assembly-unsetup.png>
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [220]
 File: figure/chapter3/part5/unsetup/middle-body-inner-pipe-ball.png Graphic file (type bmp)
 <figure/chapter3/part5/unsetup/middle-body-inner-pipe-ball.png>
 File: figure/chapter3/part5/unsetup/middle-inner-pipe-unsetup.png Graphic file (type bmp)
@@ -2873,19 +2876,16 @@ File: figure/chapter3/part5/unsetup/piston-spring-limiter.png Graphic file (type
 <figure/chapter3/part5/unsetup/piston-spring-limiter.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [220] (./chapters/chapter3/part5-variable-tool-fatigue.tex
-File: figure/research4-6/cosl-header.png Graphic file (type bmp)
-<figure/research4-6/cosl-header.png>
  [221]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [222]
+ [222] (./chapters/chapter3/part5-variable-tool-fatigue.tex
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [223])
+ [223]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [224]
+ [224])
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [225] (./chapters/chapter3/part7-life.tex
@@ -2897,23 +2897,23 @@ File: figure/research4-6/cosl-header.png Graphic file (type bmp)
  [227]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [228])
+ [228]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [229]
+ [229])
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [230]
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [231]
 Overfull \hbox (14.87474pt too wide) in paragraph at lines 669--674
 \TU/TeXGyreTermesX(0)/m/n/12.045 5/8[]\TU/SimSun(0)/m/n/12.045 下 部 近 悬 挂 器 井 段  |— —|  可 变 径 刮 管 器 收 回 外 径 \TU/TeXGyreTermesX(0)/m/n/12.045 136mm |\TU/SimSun(0)/m/n/12.045 （本 体 最 大 外 径 \TU/TeXGyreTermesX(0)/m/n/12.045 139.50mm\TU/SimSun(0)/m/n/12.045 ）|
  []
 
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
-[231]
-File: figure/research4-6/cosl-header.png Graphic file (type bmp)
-<figure/research4-6/cosl-header.png>
- [232]
+[232]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [233]
@@ -2922,10 +2922,13 @@ File: figure/research4-6/cosl-header.png Graphic file (type bmp)
  [234]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [235]) (./chapters/research4-6/entry.tex
+ [235]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [236]
+ [236]) (./chapters/research4-6/entry.tex
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [237]
 
 Package fontspec Info: 
 (fontspec)             Could not resolve font "SimSun/I" (it probably doesn't
@@ -2958,48 +2961,48 @@ Package fontspec Info:
 第五章
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
-[237
+[238
 
 
 ]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [238]
+ [239]
 File: figure/research4-6/fig4-01-1.jpg Graphic file (type bmp)
 <figure/research4-6/fig4-01-1.jpg>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [239]
+ [240]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [240]
+ [241]
 File: figure/research4-6/fig4-02-1.png Graphic file (type bmp)
 <figure/research4-6/fig4-02-1.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [241]
+ [242]
 File: figure/research4-6/fig4-03-1.png Graphic file (type bmp)
 <figure/research4-6/fig4-03-1.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [242]
+ [243]
 File: figure/research4-6/fig4-04-1.png Graphic file (type bmp)
 <figure/research4-6/fig4-04-1.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [243]
+ [244]
 File: figure/research4-6/fig4-05-1.jpg Graphic file (type bmp)
 <figure/research4-6/fig4-05-1.jpg>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [244]
+ [245]
 File: figure/research4-6/fig4-06-1.jpg Graphic file (type bmp)
 <figure/research4-6/fig4-06-1.jpg>
 File: figure/research4-6/fig4-06-2.jpg Graphic file (type bmp)
 <figure/research4-6/fig4-06-2.jpg>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [245]
+ [246]
 File: figure/research4-6/fig4-07-1.jpg Graphic file (type bmp)
 <figure/research4-6/fig4-07-1.jpg>
 File: figure/research4-6/fig4-07-2.jpg Graphic file (type bmp)
@@ -3008,49 +3011,46 @@ File: figure/research4-6/fig4-08-1.png Graphic file (type bmp)
 <figure/research4-6/fig4-08-1.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [246]
+ [247]
 File: figure/research4-6/fig4-09-1.png Graphic file (type bmp)
 <figure/research4-6/fig4-09-1.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [247]
+ [248]
 File: figure/research4-6/fig4-10-1.png Graphic file (type bmp)
 <figure/research4-6/fig4-10-1.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [248]
+ [249]
 File: figure/research4-6/fig4-11-1.png Graphic file (type bmp)
 <figure/research4-6/fig4-11-1.png>
 ) (./chapters/research4-6/chapter5.tex
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [249]
+ [250]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [250]
+ [251]
 第六章
 File: figure/research4-6/fig5-01-1.png Graphic file (type bmp)
 <figure/research4-6/fig5-01-1.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
-[251
+[252
 
 ]
 File: figure/research4-6/fig5-02-1.png Graphic file (type bmp)
 <figure/research4-6/fig5-02-1.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [252]
+ [253]
 File: figure/research4-6/fig5-03-1.png Graphic file (type bmp)
 <figure/research4-6/fig5-03-1.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [253]
+ [254]
 File: figure/research4-6/fig5-04-1.png Graphic file (type bmp)
 <figure/research4-6/fig5-04-1.png>
-File: figure/research4-6/cosl-header.png Graphic file (type bmp)
-<figure/research4-6/cosl-header.png>
- [254]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [255]
@@ -3066,29 +3066,32 @@ File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [259]
+File: figure/research4-6/cosl-header.png Graphic file (type bmp)
+<figure/research4-6/cosl-header.png>
+ [260]
 Missing character: There is no ∶ (U+2236) in font Times New Roman/OT:script=latn;language=dflt;!
 File: figure/research4-6/fig5-05-1.png Graphic file (type bmp)
 <figure/research4-6/fig5-05-1.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
-[260]
+[261]
 File: figure/research4-6/fig5-06-1.png Graphic file (type bmp)
 <figure/research4-6/fig5-06-1.png>
 File: figure/research4-6/fig5-07-1.png Graphic file (type bmp)
 <figure/research4-6/fig5-07-1.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [261]
+ [262]
 File: figure/research4-6/fig5-08-1.jpg Graphic file (type bmp)
 <figure/research4-6/fig5-08-1.jpg>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [262]
+ [263]
 File: figure/research4-6/fig5-09-1.png Graphic file (type bmp)
 <figure/research4-6/fig5-09-1.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [263]
+ [264]
 Overfull \hbox (4.05522pt too wide) in paragraph at lines 372--372
  []|[]| 
  []
@@ -3104,28 +3107,28 @@ File: figure/research4-6/fig5-10-2.jpg Graphic file (type bmp)
 <figure/research4-6/fig5-10-2.jpg>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
-[264]
+[265]
 File: figure/research4-6/fig5-11-1.png Graphic file (type bmp)
 <figure/research4-6/fig5-11-1.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [265]
+ [266]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [266]
+ [267]
 File: figure/research4-6/fig5-12-1.png Graphic file (type bmp)
 <figure/research4-6/fig5-12-1.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [267]
+ [268]
 File: figure/research4-6/fig5-13-1.png Graphic file (type bmp)
 <figure/research4-6/fig5-13-1.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [268]
+ [269]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [269]
+ [270]
 File: figure/research4-6/fig5-14-1.png Graphic file (type bmp)
 <figure/research4-6/fig5-14-1.png>
 File: figure/research4-6/fig5-15-1.png Graphic file (type bmp)
@@ -3134,29 +3137,29 @@ File: figure/research4-6/fig5-16-1.png Graphic file (type bmp)
 <figure/research4-6/fig5-16-1.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [270]
+ [271]
 File: figure/research4-6/fig5-17-1.png Graphic file (type bmp)
 <figure/research4-6/fig5-17-1.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [271]
+ [272]
 File: figure/research4-6/fig5-18-1.png Graphic file (type bmp)
 <figure/research4-6/fig5-18-1.png>
 File: figure/research4-6/fig5-19-1.png Graphic file (type bmp)
 <figure/research4-6/fig5-19-1.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [272]
+ [273]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [273]) (./chapters/research4-6/chapter6.tex
+ [274]) (./chapters/research4-6/chapter6.tex
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [274]
+ [275]
 第七章
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
-[275
+[276
 
 ]
 File: figure/research4-6/fig6-01-1.jpg Graphic file (type bmp)
@@ -3165,7 +3168,7 @@ File: figure/research4-6/fig6-02-1.png Graphic file (type bmp)
 <figure/research4-6/fig6-02-1.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [276]
+ [277]
 File: figure/research4-6/fig6-03-1.jpg Graphic file (type bmp)
 <figure/research4-6/fig6-03-1.jpg>
 File: figure/research4-6/fig6-04-1.jpg Graphic file (type bmp)
@@ -3177,22 +3180,22 @@ Missing character: There is no ∶ (U+2236) in font Times New Roman/OT:script=la
 Missing character: There is no ∶ (U+2236) in font Times New Roman/OT:script=latn;language=dflt;!
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
-[277]
+[278]
 File: figure/research4-6/fig6-05-1.png Graphic file (type bmp)
 <figure/research4-6/fig6-05-1.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [278]
+ [279]
 File: figure/research4-6/fig6-06-1.png Graphic file (type bmp)
 <figure/research4-6/fig6-06-1.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [279]
+ [280]
 File: figure/research4-6/fig6-07-1.png Graphic file (type bmp)
 <figure/research4-6/fig6-07-1.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [280]
+ [281]
 File: figure/research4-6/fig6-08-1.png Graphic file (type bmp)
 <figure/research4-6/fig6-08-1.png>
 File: figure/research4-6/fig6-09-1.png Graphic file (type bmp)
@@ -3200,31 +3203,31 @@ File: figure/research4-6/fig6-09-1.png Graphic file (type bmp)
 )
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [281]
+ [282]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [282]) (./chapters/bib.tex
+ [283]) (./chapters/bib.tex
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [283
+ [284
 
 
 
 ])
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [284] (./chapters/appendix1.tex
+ [285] (./chapters/appendix1.tex
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [285
+ [286
 
 ]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [286])
+ [287])
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
- [287] (./main.aux)
+ [288] (./main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2020/03/25>
@@ -3233,12 +3236,12 @@ Package rerunfilecheck Info: File `main.out' has not changed.
 (rerunfilecheck)             Checksum: 65B92A3E68AE7683228A450416388C2C;31128.
  ) 
 Here is how much of TeX's memory you used:
- 52806 strings out of 470139
- 1415897 string characters out of 5477718
- 1760605 words of memory out of 5000000
- 80152 multiletter control sequences out of 15000+600000
+ 52816 strings out of 470139
+ 1416308 string characters out of 5477718
+ 1760733 words of memory out of 5000000
+ 80161 multiletter control sequences out of 15000+600000
  658178 words of font info for 224 fonts, out of 8000000 for 9000
  36 hyphenation exceptions out of 8191
  93i,22n,117p,1579b,2334s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on main.xdv (302 pages, 4550136 bytes).
+Output written on main.xdv (303 pages, 4570156 bytes).

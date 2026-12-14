@@ -97,16 +97,23 @@
 
 为精确量化这一过程，实验后通过视频帧分析提取了关键时间节点下的流量、位置及残留状态数据；特别是在弯管段的位置标定中，采用了实验视频与带刻度三维模型重叠匹配的方法，通过读取铁屑堆首尾端的刻度值，精确解算了床层质心的空间位置。实验观测表明，铁屑在弯管内的宏观迁移与进入竖直段后的流态化消散呈现出截然不同的动力学特征。前者主要体现为床层整体位置的时空演变，后者则侧重于固定堆积量的衰减过程。鉴于此，后续数据处理将针对这两个阶段分别选取特定的响应变量进行定量分析。
 
-位置标定数据来自对原始视频的逐帧标定：在每个时刻识别铁屑床的头部与尾部，取二者角度的平均值作为床层中部位置，并记录对应的流量读数。标定共获得$20$个有效点，如图\ref{fig:bed_position_VS_flow_rate_inclined_section}所示。角度范围覆盖$\theta_c=0^\circ\sim72^\circ$，流量$Q=14.25\sim18.09\ \mathrm{m^3/h}$。其中$\theta_c=51^\circ\sim63^\circ$区间因流量计读数在该时间段内出现异常波动，原始记录未采集到有效数据，该区间在后续拟合中不参与计算，模型曲线由两侧数据共同约束、连续给出。
+位置标定数据来自对原始视频的逐帧标定：在每个时刻识别铁屑床的头部与尾部，取二者角度的平均值作为床层中部位置，并记录对应的流量读数。标定共获得$20$个有效点，如图\ref{fig:bed_two_stage}(a)所示。角度范围覆盖$\theta_c=0^\circ\sim72^\circ$，流量$Q=14.25\sim18.09\ \mathrm{m^3/h}$。其中$\theta_c=51^\circ\sim63^\circ$区间因流量计读数在该时间段内出现异常波动，原始记录未采集到有效数据，该区间在后续拟合中不参与计算，模型曲线由两侧数据共同约束、连续给出。
 $\theta_c>72^\circ$后，铁屑床主要进入竖直观察段并局部堆积，用弯管角度描述位置已不再适用，因此第二阶段改用视频提取的固定床可见面积作为响应量，用以描述床层的消散过程。
 
 \begin{figure}[htbp]
 	\centering
-	\includegraphics[width=.5\textwidth]{figure/chapter2/bed-position-VS-flow-rate-inclined-section.png}
-	\caption{弯管段铁屑床中部位置与流量的标定关系（$20$个有效标定点）}
-	\label{fig:bed_position_VS_flow_rate_inclined_section}
+	\subfloat[弯管段铁屑床位置与流量的标定关系]{%
+	\includegraphics[width=.485\textwidth]{figure/chapter2/bed-position-VS-flow-rate-inclined-section.png}
+	}
+	\hfill
+	\subfloat[竖直段固定床面积比的衰减与指数拟合]{%
+	\includegraphics[width=.485\textwidth]{figure/chapter2/bed-area-ratio-VS-time.png}
+	}
+	\caption{铁屑床迁移两个阶段的响应变量标定结果（(a)为$20$个有效标定点；(b)中$T$为衰减阶段相对时间，$Q\ge18.78\ \mathrm{m^3/h}$）}
+	\label{fig:bed_two_stage}
 \end{figure}
-% TODO(待补): 给出各帧对应的流量/时刻与 A*(Q) 定量关系（第二阶段衰减模型），并与式\eqref{eq:bend_model}衔接。
+
+以视频提取的固定床可见面积比$A^*$为响应量，可对第二阶段的消散过程作定量描述，结果如图\ref{fig:bed_two_stage}(b)所示。在$Q\approx18.78\ \mathrm{m^3/h}$附近固定堆积达到峰值后，$A^*$整体呈有效指数衰减，拟合得到的衰减系数$\lambda=0.0101\ \mathrm{s^{-1}}$（$R^2=0.952$，面积比RMSE为$0.070$），对应半衰期约$68\ \mathrm{s}$，可近似写为$A^*\approx\exp(-\lambda T)$。实测点在衰减初期高于指数曲线、后期则低于曲线，表明固定堆积的消散呈“先缓后急”的过程，单一指数形式只是对整体趋势的等效近似。该阶段的响应量由位置（$\theta_c$）改换为面积比（$A^*$），其起始流量$18.78\ \mathrm{m^3/h}$略高于式\eqref{eq:bend_model}的上限$Q(72^\circ)=18.09\ \mathrm{m^3/h}$，二者在流量上连续衔接。随着流量继续升高，$Q=20.42\ \mathrm{m^3/h}$时$A^*$已降至约$5\%$，而视频确认无可见颗粒的流量区间为$21.47\sim21.84\ \mathrm{m^3/h}$。需要说明的是，由于同一段视频中流量随时间同步上升，$\lambda$中同时包含了流量升高与持续冲洗两种效应，只能视为本次升流量程序下的有效衰减系数，尚不能外推为恒定流量下的清洗时间。
 在弯管迁移阶段，驱动铁屑床向前移动的是水流对床层的作用力，而阻碍其移动的主要是重力沿弯管切线方向的分量。参考直管水力学中过流量与壁面切应力的关系，流体作用力近似随流量的平方（$Q^2$）增长；重力切向分量则随弯管角度的正弦（$\sin\theta_c$）增长，在$\theta_c=0^\circ$处最小、随角度增大而增大。将两者放在同一个力平衡框架下，可以得到如下候选形式
 \begin{equation}
 	Q^2(\theta_c) = A + B\cdot \sin\theta_c

@@ -75,13 +75,14 @@
 
 \begin{table}[htbp]
     \centering
-    \caption{旋转喷头技术参数}
+    \caption{旋转喷头技术参数\protect\footnotemark}
+    \footnotetext{注：表中最大抗拉、最大抗扭为按危险截面计算的承载能力，其数值高于图纸技术要求规定的许用拉力 $400\,\mathrm{kN}$、许用扭矩 $8\,\mathrm{kN\cdot m}$（后者为设计指标，见表\ref{tab:pulsar_design_req}），二者含义不同。}
     \label{tab:rotary_nozzle_params}
-    \renewcommand{\arraystretch}{1.} % 增加行高，使表格更美观
-    \small % 9 列较宽，用小一号字避免超出页边距
+    \renewcommand{\arraystretch}{1.}
+    \small
     \setlength{\tabcolsep}{3pt}
     \begin{tabularx}{1.0\textwidth}{CCCCCCCCC}
-        \toprule % 顶线
+        \toprule
         \begin{tabular}[c]{@{}c@{}}外径\\ (mm)\end{tabular} & 
         \begin{tabular}[c]{@{}c@{}}总长\\ (mm)\end{tabular} & 
         \begin{tabular}[c]{@{}c@{}}喷嘴尺寸\\ (mm $\times$ n)\end{tabular} & 
@@ -91,11 +92,10 @@
         扣型 & 
         \begin{tabular}[c]{@{}c@{}}最大抗拉\\ (kN)\end{tabular} & 
         \begin{tabular}[c]{@{}c@{}}最大抗扭\\ ($\text{kN}\cdot\text{m}$)\end{tabular} \\
-        \midrule % 栏目线
+        \midrule
         105 & 1045 & $3.175 \times 7$ & $100\sim500$ & $10\sim300$ & $\le 70$ & \begin{tabular}[c]{@{}c@{}}NC31\\ ($\text{P}\times\text{B}$)\end{tabular} & 663 & 8.5 \\
-        \bottomrule % 底线
+        \bottomrule
     \end{tabularx}
-    \par\vspace{4pt}{\small 注：表中最大抗拉、最大抗扭为按危险截面计算的承载能力，其数值高于图纸技术要求规定的许用拉力 $400\,\mathrm{kN}$、许用扭矩 $8\,\mathrm{kN\cdot m}$（后者为设计指标，见表\ref{tab:pulsar_design_req}），二者含义不同。}
 \end{table}
 
 \subsubsection{毛刷刮管器}

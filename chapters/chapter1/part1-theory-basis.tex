@@ -208,7 +208,7 @@ JKR 模型的法向力取决于接触面半径 $\alpha$ 和表面能 $\gamma$，
     \label{eq:JKR_overlap}
 \end{equation}
 
-式中：$\alpha$ 为考虑粘附力时的接触面半径；$\gamma$ 为表面能（单位：J/m$^{2}$）。
+式中，$\alpha$ 为考虑粘附力时的接触面半径；$\gamma$ 为表面能（单位：J/m$^{2}$）。
 
 当 $\gamma = 0$ 时，粘附项消失，JKR 法向力退化为经典 Hertz--Mindlin 法向力：
 \begin{equation}
@@ -217,20 +217,20 @@ JKR 模型的法向力取决于接触面半径 $\alpha$ 和表面能 $\gamma$，
     \label{eq:Hertz_force}
 \end{equation}
 
-该模型即使在颗粒未发生物理接触的情况下，仍能提供吸引力（凝聚力）。颗粒间存在非零凝聚力的最大间隙 $\delta_{\mathrm{c}}$ 定义为：
+该模型即使在颗粒未发生物理接触的情况下，仍能提供吸引力（凝聚力）。颗粒间存在非零凝聚力的最大间隙 $\delta_{\mathrm{c}}$ 定义为
 \begin{equation}
     \delta_{\mathrm{c}} = \sqrt[3]{\frac{4\pi\alpha_{\mathrm{c}}}{E^{\mathrm{eq}}}}
     + \frac{\alpha_{\mathrm{c}}^{2}}{R^{\mathrm{eq}}}
     \label{eq:critical_gap}
 \end{equation}
 
-其中临界接触半径 $\alpha_{\mathrm{c}}$ 为：
+其中临界接触半径 $\alpha_{\mathrm{c}}$ 为
 \begin{equation}
     \alpha_{\mathrm{c}} = \left(\frac{9\pi\gamma R^{\mathrm{eq}2}}{2E^{\mathrm{eq}}}\right)^{\frac{1}{3}}
     \label{eq:critical_radius}
 \end{equation}
 
-当 $\delta < \delta_{\mathrm{c}}$ 时，模型返回零力。最大凝聚力（即拉脱力，pull-off force）发生在颗粒未实际接触且间隙小于 $\delta_{\mathrm{c}}$ 时，其表达式为：
+当 $\delta < \delta_{\mathrm{c}}$ 时，模型返回零力。最大凝聚力（即拉脱力，pull-off force）发生在颗粒未实际接触且间隙小于 $\delta_{\mathrm{c}}$ 时，其表达式为
 \begin{equation}
     F_{\mathrm{c}} = -\frac{3}{2}\pi\gamma R^{\mathrm{eq}}
     \label{eq:pull_off_force}

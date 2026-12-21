@@ -71,8 +71,8 @@ SyncTeX 正/反向定位和首次编译出现莫名其妙的错误。
 所以旧的“×3 遍”配方 ≈ 10 分钟，其中 9 分钟是把同一件最贵的事重复了 3 次。两处改动：
 
 1. **中间遍次加 `-no-pdf`，最后只写一次 PDF**——`build-fast.sh` 与 `.vscode/settings.json` 已改。
-   从约 10 分钟降到约 40 秒。
-2. **插图降到 300 DPI**——`tools/analyze_figures.py` 按 `\includegraphics` 的
+   即使保留原图，构建时间也从约 10 分钟降到约 1.5 分钟（2 遍排版 29 s + `xdvipdfmx -z 1` 61 s）。
+2. **插图降到 300 DPI（可选，当前已还原为原图）**——`tools/analyze_figures.py` 按 `\includegraphics` 的
    `width`/`height`（含 `\textwidth` 等）算出每张图在版面上的**实际** DPI，
    `tools/optimize_figures.py --apply` 把超过 300 DPI 的图等比缩到 300 DPI：
 
@@ -83,10 +83,13 @@ python tools/optimize_figures.py --apply         # 真改，原图备份到 figu
 python tools/optimize_figures.py --apply --target-dpi 400   # 需要更清晰时
 ```
 
-已执行结果：80 张图 113 MB → 26 MB，`figure/` 166 MB → 26 MB，PDF 88 MB → 46 MB，
-PDF 生成 183 s → 14 s。300 DPI 已高于印刷要求（正文插图 300 DPI 即为“照片级”）。
+曾执行结果：80 张图 113 MB → 26 MB，`figure/` 166 MB → 26 MB，PDF 88 MB → 46 MB，
+PDF 生成 183 s → 14 s。300 DPI 已高于印刷要求（正文插图 300 DPI 即为“照片级”），
+但会损失放大后的细节；**当前按你的要求已把插图全部还原为原图**，
+仅保留第 1 项的编译方式加速。
 
-- 原图备份在 `figure/_orig/`（114 MB），检查 PDF 没问题后可删除：`rm -rf figure/_orig`。
-- 想完全还原：`git checkout -- figure`，或把 `figure/_orig/` 里的文件拷回原位。
+- 原图备份仍在 `figure/_orig/`（114 MB，已在 `.gitignore` 中忽略），确认不再需要后可删除：
+  `rm -rf figure/_orig`。
+- 以后想再次缩图，直接运行上面的 `optimize_figures.py --dry-run` 查看，再加 `--apply`。
 - 定稿若嫌 `-z 1` 的 PDF 偏大，跑 `./build-fast.sh --final`（`-z 9`，约 3 分钟）。
 

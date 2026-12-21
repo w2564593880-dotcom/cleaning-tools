@@ -1,0 +1,1201 @@
+\clearpage\begingroup\sloppy
+
+\renewcommand{\theequation}{\thechapter-\arabic{equation}}
+
+\chapter{工具应用效果的多因素分析方法研究}
+
+现场套铣作业中，地面扭矩上升与进尺增加并不总是同步。为识别影响工具作业效率的主要参数，项目组整理了12口井的2040条作业记录，并按工具类型、规格和工件材料完成五组室内实验，共覆盖378个工况，获得1134项响应数据。
+
+现场分析将钻压、转速和扭矩与同一时段的进尺配对，追踪参数调整前后的作业变化。室内实验分别比较增大钻压与提高转速对钻速、扭矩和磨损的影响，为确定作业参数的选择顺序提供依据。
+
+\section{现场作业与室内实验数据集构建}
+
+\label{sec:r46-4.1}
+
+工具“设计—应用”数据集通过工具型号和规格关联结构参数、作业条件与性能指标。现场记录按井号和工具趟次组织，保留工具外径、齿形、处理对象、作业参数、进尺及出井检查结果。室内实验按工具和工件材料分组，将每组钻压、转速与该工况的三项实测值对应，见表\ref{dect5-1}。
+
+\begin{table}[H]\centering\caption{工具应用数据集的主要内容}\label{dect5-1}
+
+\setstretch{1.05}\fontsize{10.5}{13}\selectfont\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.18}
+
+\begin{tabular}{@{}>{\centering\arraybackslash}m{\dimexpr 0.2\linewidth-2.4pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.35\linewidth-4.2pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.45\linewidth-5.4pt\relax}@{}}\toprule
+
+资料类别 & 主要内容 & 数据量及用途 \\\midrule
+
+现场作业记录 & 井号、工具趟次、参数、进尺、循环和出井检查 & 12口井、2040条记录；47组连续作业 \\
+
+110 mm室内实验 & 三类工具与两种材料；钻速、扭矩和质量磨损 & 360个工况，1080项响应数据 \\
+
+146 mm套铣实验 & 42CrMo钢；钻速、扭矩和磨损高度 & 18个工况，54项响应数据 \\
+
+\bottomrule\end{tabular}\end{table}
+
+110 mm工具分四组，每组90个工况，共1080项响应数据。146 mm套铣工具加工42CrMo钢，完成18个工况，获得54项响应数据。两种规格的磨损分别以质量损失和高度减少量计，分组统计，保留各自的测量单位。
+
+\section{现场日报整理与作业过程分析}
+
+\label{sec:r46-4.2}
+
+\subsection{现场数据整理}
+
+\label{sec:r46-4.2.1}
+
+现场数据来自12口井的日报，共整理362张日报工作表中的2040条原始作业记录。按同井、同趟工具和同一次连续作业归并，保留调参、推进、循环及检查的先后关系，形成47组连续作业。各类别的数据量见表\ref{dect5-2}。
+
+\begin{table}[H]\centering\caption{现场日报的分析数据量}\label{dect5-2}
+
+\setstretch{1.05}\fontsize{10.5}{13}\selectfont\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.18}
+
+\begin{tabular}{@{}>{\centering\arraybackslash}m{\dimexpr 0.24\linewidth-5.76pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.19\linewidth-4.56pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.19\linewidth-4.56pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.19\linewidth-4.56pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.19\linewidth-4.56pt\relax}@{}}\toprule
+
+作业类型 & 涉及井数 & 工具趟次 & 连续作业组 & 参数及过程阶段数 \\\midrule
+
+磨铣 & 4 & 5 & 5 & 9 \\
+
+套铣 & 7 & 14 & 19 & 64 \\
+
+切割 & 7 & 19 & 23 & 79 \\
+
+合计 & 12口井 & 按作业类型统计 & 47 & 152 \\
+
+\bottomrule\end{tabular}\end{table}
+
+切割作业以水力切割为主，23组作业中包括18次水力切割、4次电动机械切割和1次镁基切割。按各次作业的参数调整过程划分阶段，可对照分析参数变化前后的作业情况。
+
+以BZ34-9-A26井第1趟套铣为例，套铣鞋外径为152.4 mm，底齿和内齿加厚。日报记录该阶段转速为50 r/min，地面扭矩为6.8～9.7 kN·m，套铣进尺达到0.43 m后推进减慢。按同一方法整理磨铣和套铣记录，得到66条参数与扭矩配对记录、49个参数与进尺对应时段。
+
+\subsection{作业参数与效果的现场对照}
+
+\label{sec:r46-4.2.2}
+
+对7组套铣作业按日报所列范围的中点计算钻压与地面扭矩的Pearson相关系数，结果有正有负。表\ref{dect5-3}选取至少包含6个参数阶段的4组作业，以Spearman秩相关系数$\rho$比较两者的变化趋势。每次剔除一条记录后重新计算$\rho$，列出复算结果的最小值和最大值。
+
+\begin{table}[H]\centering\caption{典型套铣作业中钻压与地面扭矩的相关性}\label{dect5-3}
+
+\setstretch{1.05}\fontsize{10.5}{13}\selectfont\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.18}
+
+\begin{tabular}{@{}>{\centering\arraybackslash}m{\dimexpr 0.3\linewidth-5.4pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.23\linewidth-4.14pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.23\linewidth-4.14pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.24\linewidth-4.32pt\relax}@{}}\toprule
+
+连续作业组 & 参数阶段数 & 相关系数$\rho$ & 相关系数复算范围 \\\midrule
+
+BZ34-9-A26 第1趟第1组 & 9 & $-$0.834 & $-$0.929～$-$0.761 \\
+
+BZ34-9-A26 第4趟第1组 & 12 & $-$0.476 & $-$0.658～$-$0.306 \\
+
+CFD6-4-A5 第2趟第2组 & 6 & +0.277 & $-$0.224～+0.860 \\
+
+SZ36-1-A21 第1趟第1组 & 6 & +1.000 & +1.000～+1.000 \\
+
+\bottomrule\end{tabular}\end{table}
+
+BZ34-9-A26井两趟套铣的钻压与地面扭矩均呈负相关，SZ36-1-A21井第1趟呈正相关。CFD6-4-A5井第2趟第2组的复算范围跨越零点。不同井次的相关方向和稳定程度存在差异。
+
+日报记录了参数变化与进尺变化不同步的现象。A26第4趟套铣将转速从30～40 r/min提高到60～70 r/min后，地面扭矩升高，后续两个时段仍没有新增进尺。WZ11-1-A11S1第1趟磨铣的两段工作扭矩均为5.63～7.46 kN·m，前段19.5 h内进尺0.52 m，后段2.5 h无进尺。现场效果评价需要结合扭矩与进尺的变化共同判断。
+
+在A26第3趟套铣中，活动管柱、替入5 m${}^3$稠塞并调整参数后，累计进尺由0.10 m增加到0.15 m，反映出联合处理后的作业改善。A26第1趟后期则出现钻压增大、进尺逐渐减慢的情况。这些过程记录显示，现场参数调整往往伴随井下作业条件变化。
+
+切割作业中，11次有初始阶段起止扭矩记录，其中10次扭矩中点下降。10次具有同转速空转记录的作业中，有8次末段扭矩范围与空转范围重叠。现场以扭矩变化追踪切割进程，以提活、割口或打捞记录确认切断结果。LD5-2N-A19井C02作业的排量回到10 m${}^3$/h时，泵压为8.3 MPa，高于早期同排量下的1.82～2.84 MPa。出井检查发现马达旋转异常。
+
+\subsection{现场应用效果的评价方法}
+
+\label{sec:r46-4.2.3}
+
+同一趟作业按处理对象和参数调整时刻划分阶段，逐段对照钻压、转速、地面扭矩和新增进尺，并结合循环、活动管柱和出井检查解释推进变化。地面扭矩同时受工具负载与管柱摩阻影响，马达驱动作业还须区分地面转速与井下工具转速。
+
+现场以日报时段内的新增进尺除以作业时长计算推进率，同时记录循环、起下钻和检查所占时间。室内以工件钻除深度除以实际钻除时间计算钻速。
+
+A26井的作业记录表明，单看扭矩变化难以判断提速效果。室内实验固定各组的工具和工件材料，在相同转速下比较不同钻压，在相同钻压下比较不同转速，同步测量钻速、扭矩和磨损。
+
+\section{110 mm套磨铣实验及分析方法}
+
+\label{sec:r46-4.3}
+
+\subsection{实验装置与工具材料}
+
+\label{sec:r46-4.3.1}
+
+室内套磨铣实验采用油气井筒清洁工具工作性能实验系统。装置包括工具与工件夹持机构、旋转驱动模块、钻压控制模块和信号采集显示模块，配备超景深显微成像系统、电子天平等测量设备。装置与装夹形式见图\ref{decf5-1}。
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-01.jpg}%
+
+\caption{套磨铣实验系统及工具工件装夹}\label{decf5-1}\end{figure}
+
+装置转速范围为20～200 r/min，轴向加载范围为0～20 kN。工装适配外径100～110 mm的工具，采用NC26母扣连接。工具含堆焊磨粒的总长为230～240 mm。
+
+\begin{table}[H]\centering\caption{室内套磨铣实验的工具与材料}\label{dect5-4}
+
+\setstretch{1.05}\fontsize{10.5}{13}\selectfont\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.18}
+
+\begin{tabular}{@{}>{\centering\arraybackslash}m{\dimexpr 0.15\linewidth-2.7pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.27\linewidth-4.86pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.27\linewidth-4.86pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.31\linewidth-5.58pt\relax}@{}}\toprule
+
+实验分组 & 工具 & 工件材料 & 钻压与转速组合数 \\\midrule
+
+第1组 & 平底式磨铣工具 & 45号钢 & 90 \\
+
+第2组 & 刀翼式磨铣工具 & 45号钢 & 90 \\
+
+第3组 & 套铣工具 & 45号钢 & 90 \\
+
+第4组 & 套铣工具 & 铸铁 & 90 \\
+
+\bottomrule\end{tabular}\end{table}
+
+\subsection{实验参数与性能指标}
+
+\label{sec:r46-4.3.2}
+
+表\ref{dect5-4}中每组设置10个钻压水平（2～20 kN，间隔2 kN）和9个转速水平（20～100 r/min，间隔10 r/min），形成90个参数组合。四组共360个工况，对应钻速、工作扭矩和磨损量1080项指标值。三项指标按相同工具、材料、钻压和转速配对，原始矩阵保留于分析测试（实验）报告附录。
+
+钻速由工件钻除深度与钻除时间计算，工作扭矩由信号采集模块获取，磨损量为试前与试后工具质量差，单位为g。磨损量用于比较各工况的工具消耗；耐用性评价另按累计运行时间、行程或循环次数及功能保持情况记录。
+
+\subsection{多因素分析方法}
+
+\label{sec:r46-4.3.3}
+
+按工具与材料分组，计算钻压、转速、钻速、扭矩和磨损量的Pearson相关系数。以钻速总平方和为基准，比较钻压和转速各水平均值对应的变异占比，描述本参数网格中的主要响应。再按2～10 kN、12～16 kN和18～20 kN划分钻压区间，识别各区间内转速作用的变化。
+
+在相同钻压、转速下，以平底式和刀翼式磨铣工具加工45号钢的实验结果比较工具类型的影响，以同一套铣工具加工45号钢和铸铁的结果比较工件材料的影响。第五章在此基础上综合考虑钻速、扭矩和磨损量，开展多目标作业参数优选。
+
+\section{110 mm室内实验的影响因素分析结果}
+
+\label{sec:r46-4.4}
+
+\subsection{钻压与各项性能的关系}
+
+\label{sec:r46-4.4.1}
+
+四组实验中，钻压与钻速的相关系数为0.772～0.949，与扭矩为0.361～0.905，与磨损量为0.781～0.991，均高于对应转速与性能的整体相关系数。两类磨铣工具中，钻压与磨损量的相关系数分别为0.987和0.991，提高钻压时，钻速增加通常伴随工具磨损增加。图\ref{decf5-2}的上三角为相关系数，下三角为散点与线性趋势，对角线为各参数的数据分布。
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-02.jpg}%
+
+\caption{四组工具与材料条件下的五变量相关性矩阵}\label{decf5-2}\end{figure}
+
+四组实验中，钻压水平差异对钻速变异的解释比例为64.7\%～91.8\%，高于转速的2.9\%～25.3\%。其中，转速对两组套铣钻速变异的解释比例分别为25.3\%和12.3\%，高于平底式磨铣的5.1\%和刀翼式磨铣的2.9\%。
+
+图\ref{decf5-3}中，散点为各转速下的实测值，连线为同一钻压下9个转速对应的平均钻速。钻压由16 kN增至20 kN，平底式磨铣、刀翼式磨铣、套铣45号钢和套铣铸铁的平均钻速分别提高4.3\%、10.7\%、2.2\%和17.6\%。平底式和刀翼式磨铣工具的平均磨损量分别增加17.5\%和20.3\%。套铣45号钢的平均扭矩和磨损量分别降低2.9\%和1.8\%，套铣铸铁的平均磨损量增加16.0\%。
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-03.jpg}%
+
+\caption{四组实验中钻速随钻压的变化}\label{decf5-3}\end{figure}
+
+\subsection{转速与性能的关系随钻压区间变化}
+
+\label{sec:r46-4.4.2}
+
+整个实验范围内，转速与钻速的相关系数为0.163～0.502，低于钻压与钻速的相关系数；转速与扭矩、磨损量的相关性也较弱。按钻压分区后，各项关系明显变化，见图\ref{decf5-4}。低、中、高钻压区间分别为2～10 kN、12～16 kN和18～20 kN。
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-04.jpg}%
+
+\caption{不同钻压区间内转速与三项性能的相关性}\label{decf5-4}\end{figure}
+
+低、中、高钻压区间内，转速与钻速的相关系数分别为$-$0.005～0.379、0.705～0.951和0.953～0.997。固定16 kN，将转速由20提高至100 r/min时，四组钻速分别由7.47、6.76、8.02和5.87 mm/min提高到11.43、10.73、19.28和13.24 mm/min，显示提高转速的收益与钻压条件相互配合。
+
+分区结果还表明，在高钻压区间，转速与扭矩的相关系数为0.34～0.78，与磨损量为0.74～0.97。提高转速带来提速效果的同时，负载与磨损也会发生变化，需要结合具体工具和材料综合选参。
+
+\subsection{工具类型与工件材料的影响}
+
+\label{sec:r46-4.4.3}
+
+\begin{table}[H]\centering\caption{四组实验的实测性能范围}\label{dect5-5}
+
+\setstretch{1.05}\fontsize{10.5}{13}\selectfont\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.18}
+
+\begin{tabular}{@{}>{\centering\arraybackslash}m{\dimexpr 0.27\linewidth-4.86pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.24\linewidth-4.32pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.24\linewidth-4.32pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.25\linewidth-4.5pt\relax}@{}}\toprule
+
+工具与材料 & 钻速 (mm/min) & 扭矩 (N·m) & 磨损量 (g) \\\midrule
+
+平底式磨铣45号钢 & 1.78～11.43 & 12.21～36.64 & 0.96～5.58 \\
+
+刀翼式磨铣45号钢 & 0.88～11.61 & 7.39～39.52 & 0.78～5.62 \\
+
+套铣45号钢 & 2.51～19.28 & 32.23～70.53 & 1.98～8.50 \\
+
+套铣铸铁 & 1.52～16.33 & 17.03～78.88 & 0.68～11.99 \\
+
+\bottomrule\end{tabular}\end{table}
+
+表\ref{dect5-5}列出各组实测范围。加工45号钢时，按90个工况配对比较，刀翼式磨铣相对平底式磨铣的平均钻速、扭矩和磨损量分别变化$-$9.8\%、$-$4.2\%和$-$4.1\%。刀翼式磨铣在20 kN、100 r/min时取得11.61 mm/min的单点最高钻速。比较两类工具时，应同时考虑整个实验参数范围内的钻速、扭矩和工具消耗。
+
+同一套铣工具加工铸铁时，相对加工45号钢的平均钻速低35.2\%，平均扭矩低4.8\%，平均磨损量低0.6\%；而在16、18、20 kN的27组相同参数设置下，铸铁组的平均扭矩和磨损量分别高27.1\%和33.0\%。材料变化不仅影响平均性能，还改变高载荷区间的扭矩和磨损水平。两类套铣材料条件因此需要分别分析和建模。
+
+四组实验中，钻速与磨损量均呈强正相关（r＝0.90～0.98）。因此，选参时先按工具和材料分组，在组内比较不同钻压下的钻速与磨损量，再结合该钻压区间内转速与扭矩的关系选择转速。
+
+\section{146 mm套铣实验与主要影响因素分析}
+
+\label{sec:r46-4.5}
+
+采用外径146 mm的套铣工具加工42CrMo钢，设置3档钻压和6档转速，完成18组室内实验，取得54项响应数据。实验装置及工况见表\ref{dect5-6}，各工况的实测结果见表\ref{dect5-7}。
+
+\subsection{实验对象与指标定义}
+
+\label{sec:r46-4.5.1}
+
+水平钻机通过回转驱动带动套铣工具旋转，给进机构沿试件轴向推进。42CrMo试件由夹持装置固定，工具工作端与试件端部接触，形成环形切削区域。图\ref{decf5-5}和图\ref{decf5-6}给出设备与装夹记录，图\ref{decf5-7}比较工具工作端在实验前后的形貌。
+
+\begin{table}[H]\centering\caption{146 mm套铣实验对象与工况设置}\label{dect5-6}
+
+\setstretch{1.05}\fontsize{10.5}{13}\selectfont\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.18}
+
+\begin{tabular}{@{}>{\centering\arraybackslash}m{\dimexpr 0.26\linewidth-1.56pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.74\linewidth-4.44pt\relax}@{}}\toprule
+
+项目 & 内容 \\\midrule
+
+工具及工件 & 外径146 mm套铣工具；42CrMo材料 \\
+
+加载方式 & 水平钻机回转与轴向给进 \\
+
+钻压水平 & 20、25、35 kN \\
+
+转速水平 & 60、75、90、120、150、180 r/min \\
+
+工况数量 & 3个钻压水平$\times$6个转速水平，共18组 \\
+
+响应指标 & 钻速（mm/min）、扭矩（N·m）、磨损高度（mm） \\
+
+\bottomrule\end{tabular}\end{table}
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-05.jpg}%
+
+\caption{水平钻机套铣实验装置}\label{decf5-5}\end{figure}
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.485\linewidth,height=.72\textheight,keepaspectratio]{dec456-06.jpg}%
+
+\hfill
+
+\includegraphics[width=.485\linewidth,height=.72\textheight,keepaspectratio]{dec456-07.jpg}%
+
+\caption{工具与试件装夹及接触位置 左为实验前 右为实验中}\label{decf5-6}\end{figure}
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.485\linewidth,height=.72\textheight,keepaspectratio]{dec456-08.jpg}%
+
+\hfill
+
+\includegraphics[width=.485\linewidth,height=.72\textheight,keepaspectratio]{dec456-09.jpg}%
+
+\caption{工具工作端形貌 左为实验前 右为实验后}\label{decf5-7}\end{figure}
+
+钻速按稳定段进尺除以稳定段时间计算，时间换算为分钟。扭矩取该工况的记录值，磨损高度取对应实验前后工具高度之差。各工况持续时间不同，比较磨损高度时一并核对运行时间和工具初始状态。表\ref{dect5-7}所列磨损高度为单次实验的磨损量，单位为mm。
+
+\begin{table}[H]\centering\caption{146 mm套铣42CrMo钢的18组室内实验结果}\label{dect5-7}
+
+\setstretch{1.05}\fontsize{10.5}{13}\selectfont\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.18}
+
+\begin{tabular}{@{}>{\centering\arraybackslash}m{\dimexpr 0.17\linewidth-4.08pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.18\linewidth-4.32pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.23\linewidth-5.52pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.19\linewidth-4.56pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.23\linewidth-5.52pt\relax}@{}}\toprule
+
+钻压 （kN） & 转速 （r/min） & 钻速 （mm/min） & 扭矩 （N·m） & 磨损高度 （mm） \\\midrule
+
+20 & 60 & 0.388 & 1046.09 & 0.239 \\
+
+20 & 75 & 0.518 & 1098.02 & 0.230 \\
+
+20 & 90 & 0.617 & 2367.00 & 0.179 \\
+
+20 & 120 & 0.588 & 4064.98 & 0.315 \\
+
+20 & 150 & 0.522 & 3921.05 & 0.329 \\
+
+20 & 180 & 0.486 & 7574.84 & 0.271 \\
+
+25 & 60 & 0.447 & 2101.71 & 0.322 \\
+
+25 & 75 & 0.754 & 2743.58 & 0.313 \\
+
+25 & 90 & 0.713 & 3028.67 & 0.320 \\
+
+25 & 120 & 0.685 & 3686.25 & 0.289 \\
+
+25 & 150 & 0.669 & 5088.75 & 0.350 \\
+
+25 & 180 & 0.676 & 6348.30 & 0.442 \\
+
+35 & 60 & 0.514 & 5275.87 & 0.320 \\
+
+35 & 75 & 0.921 & 4253.84 & 0.462 \\
+
+35 & 90 & 0.986 & 7503.23 & 0.440 \\
+
+35 & 120 & 1.003 & 9837.37 & 0.445 \\
+
+35 & 150 & 1.008 & 9696.73 & 0.387 \\
+
+35 & 180 & 0.978 & 9329.32 & 0.447 \\
+
+\bottomrule\end{tabular}\end{table}
+
+\subsection{钻压与转速对性能的影响}
+
+\label{sec:r46-4.5.2}
+
+图\ref{decf5-8}显示，20 kN组和25 kN组的钻速分别在90 r/min和75 r/min达到组内最大值。35 kN组在90～180 r/min范围内的钻速为0.978～1.008 mm/min，继续提高转速的提速幅度有限。以35 kN组为例，转速从75提高至150 r/min，钻速提高9.4\%，扭矩却增加128.0\%。
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-10.jpg}%
+
+\caption{146 mm套铣在不同钻压下的三项性能随转速变化}\label{decf5-8}\end{figure}
+
+固定转速为75 r/min，钻压由25增至35 kN，钻速由0.754增至0.921 mm/min，提高22.1\%。同期扭矩由2743.58增至4253.84 N·m，磨损高度由0.313增至0.462 mm，分别增加55.0\%和47.6\%。两者增幅均高于钻速增幅，因此需要同时考察提速效果、扭矩和磨损。
+
+\subsection{钻压、转速与三项性能的相关性}
+
+\label{sec:r46-4.5.3}
+
+对18组实验数据计算Pearson相关系数（图\ref{decf5-9}）。钻压与钻速、磨损高度的相关系数分别为0.787和0.773，均高于转速与相应指标的相关系数（0.255和0.342）。扭矩与钻压、转速的相关系数分别为0.676和0.649。由此可见，选择钻压时应重点比较钻速与磨损，校核扭矩时还要同时考虑转速。
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-11.jpg}%
+
+\caption{146 mm套铣钻压 转速与三项响应的Pearson相关性}\label{decf5-9}\end{figure}
+
+两种规格工具的磨损测量方法不同。110 mm工具以质量损失（g）表征磨损，146 mm工具以磨损高度（mm）表征磨损。后续分析按工具规格、类型和工件材料分组，分别建立钻压、转速与三项性能的关系。
+
+\section{应用数据集与可视化查询}
+
+\label{sec:r46-4.6}
+
+Power BI设置现场作业和室内实验两个查询页面。现场页以井号和工具趟次为索引，可追溯作业过程。室内页以工具和工件材料为索引，可比较不同钻压与转速组合下的实验结果。
+
+\subsection{现场数据查询}
+
+\label{sec:r46-4.6.1}
+
+图\ref{decf5-10}所示的现场查询页收录12口井、34趟作业、149条阶段记录及9张照片。选定井号和趟次后，磨铣与套铣作业可查钻压、转速、地面扭矩和进尺，切割作业可查排量与泵压。表\ref{dect5-2}按连续作业过程统计，查询页按已登记的趟次和阶段展示，二者的统计单元不同。
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-12.jpg}%
+
+\caption{井筒工具应用数据集现场查询界面}\label{decf5-10}\end{figure}
+
+按井号选取A26井，再按趟次查看套铣作业记录，可将第1趟推进减慢、第3趟恢复进尺和第4趟扭矩升高后进尺停滞的过程分别对应到作业参数和处理措施。
+
+\subsection{室内实验查询与数据维护}
+
+\label{sec:r46-4.6.2}
+
+室内查询页展示110 mm工具四组实验的360个工况和1080项响应数据，支持按工具、工件材料、钻压和转速查询。146 mm套铣的18个工况及54项响应数据列于表\ref{dect5-7}。五组数据共同用于分组建模。
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-13.jpg}%
+
+\caption{井筒工具应用数据集室内实验查询界面}\label{decf5-11}\end{figure}
+
+图\ref{decf5-11}左侧散点图显示钻速与扭矩的关系，中部按工具和材料比较平均钻速，并按钻压与转速列出工况分布，右侧显示工具照片。选定工具和材料后，可比较同一钻压下不同转速对应的钻速。
+
+配套操作教程分3章14步，介绍现场登记、室内实验登记和数据更新。新增资料时，先按来源填写井号、趟次或工况编号，核对参数单位，再刷新页面，逐项检查记录数、筛选结果与原始资料是否一致。
+
+\section{本章研究成果}
+
+\label{sec:r46-4.7}
+
+现场作业中，钻压与地面扭矩的相关方向随趟次变化，结合同时段进尺能够识别推进停滞和恢复过程。五组室内实验表明，钻压是影响钻速和磨损的主要作业参数。110 mm工具在高钻压区间内，转速与钻速的相关性增强。146 mm套铣在75 r/min下由25 kN增至35 kN时，钻速提高22.1\%，扭矩和磨损高度分别增加55.0\%和47.6\%。据此，作业参数优选按工具和材料分组，先比较钻压，再在相应钻压区间内选择转速，同时考察提速幅度、扭矩和磨损。
+
+\chapter{井筒清洁工具性能评价与作业参数优选研究}
+
+井筒清洁工具的评价围绕清洁效果、耐用性和作业效率展开。项目组根据管壁除垢、铁屑回收、杂质过滤和筛管疏通等任务，为五类清洁工具分别确定试验装置、测量方法和评价指标。
+
+套磨铣作业中，钻速提高往往伴随扭矩或磨损增加。针对第四章的五组套磨铣实验，项目组分别建立钻速、扭矩和磨损预测模型，在满足三项性能要求的组合中按作业目标优选钻压和转速。
+
+\section{五类井筒清洁工具室内测试评价方法}
+
+\label{sec:r46-5.1}
+
+试验按工具的实际工作过程设置测量环节。刮刷前后测量管壁附着物的变化，吸附和上提后分别称量铁屑，过滤时同步测量杂质收集量与压差，筛管清洗前后在相同压差下测量流量。
+
+试验按功能与清洁效果、耐用性和作业效率三个方面组织。先检查工具动作，再测量作业前后的残留量、回收量或过筛流量。重复作业后在相同条件下复测，比较性能变化。评价效率时统一计时起点和终点，比较完成相同任务所需的时间或单位时间处理量。
+
+\subsection{评价内容与试验安排}
+
+\label{sec:r46-5.1.1}
+
+表\ref{dect6-1}列出各类工具的试验项目和评价指标，表\ref{dect6-2}列出重复使用后的检查内容及作业效率比较方法。各类工具的试验步骤见\ref{sec:r46-5.1.4}～\ref{sec:r46-5.1.8}节。
+
+\begin{table}[H]\centering\caption{五类工具功能与清洁效果试验}\label{dect6-1}
+
+\setstretch{1.05}\fontsize{10.5}{13}\selectfont\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.18}
+
+\begin{tabular}{@{}>{\centering\arraybackslash}m{\dimexpr 0.18\linewidth-3.24pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.2\linewidth-3.6pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.3\linewidth-5.4pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.32\linewidth-5.76pt\relax}@{}}\toprule
+
+评价对象 & 评价内容 & 试验项目 & 评价指标 \\\midrule
+
+“四合一”通刮刷磁工具 & 工具通过性； 刮刷清洁效果； 铁屑吸附能力 & 管内通过与刮刷清洁试验； 铁屑吸附试验 & 通过管段所需推拉力； 附着物清除率； 铁屑吸附率 \\
+
+大容量强磁吸附工具 & 铁屑吸附能力； 冲洗和上提后的铁屑保留能力； 容屑能力 & 流动液体中的铁屑吸附试验； 铁屑保留与容量试验 & 铁屑吸附率、回收率、保留率和最大保留质量 \\
+
+多功能过滤工具 & 过滤通道开闭； 不同粒径杂质收集效果； 杂质收集容量 & 下放与上提时的过滤功能检查； 杂质过滤和收集容量试验 & 通道开闭异常次数； 各粒径组杂质收集率； 过滤组件进出口压差； 可收集的杂质质量 \\
+
+可变径刮管工具 & 刮板张开与收回； 贴壁刮削效果 & 刮板张开与收回试验； 管壁刮削试验 & 张开、收回时的压差及外径； 附着物清除率 \\
+
+“三合一”脉冲式冲刮刷工具 & 整机功能、冲砂、刮刷及筛管疏通效果 & 脉冲与旋转检查、铺砂管段冲洗、套管刮刷及筛管疏通试验 & 脉冲压力、喷头转速、清砂率、附着物清除率和筛管流量恢复率 \\
+
+\bottomrule\end{tabular}\end{table}
+
+各项试验按工具规格确定试验管径和运行范围，按清洁任务确定评价指标。刮刷试验以清洁前的垢层质量为基准，铁屑吸附和过滤试验以投入质量为基准，筛管疏通试验以堵塞造成的流量损失为基准。各指标的计算方法见相应工具试验。
+
+\begin{table}[H]\centering\caption{五类工具耐用性与作业效率试验}\label{dect6-2}
+
+\setstretch{1.05}\fontsize{10.5}{13}\selectfont\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.18}
+
+\begin{tabular}{@{}>{\centering\arraybackslash}m{\dimexpr 0.2\linewidth-2.4pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.4\linewidth-4.8pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.4\linewidth-4.8pt\relax}@{}}\toprule
+
+评价对象 & 耐用性检查 & 作业效率比较 \\\midrule
+
+“四合一”通刮刷磁工具 & 反复刮刷，累计行程，测刮板、刷丝磨损； 复测附着物清除率和铁屑吸附率。 & 同等污染的管段分别清洁不同时间，称量残留； 比较达到清洁要求的时间及每分钟清除量。 \\
+
+大容量强磁吸附工具 & 重复吸附、冲洗上提、清理安装，测保护件磨损； 分别复测吸附率和保留率。 & 固定铁屑组成和投入量，测带出质量与运行时间； 比较每分钟带出量及吸附、保留率。 \\
+
+多功能过滤工具 & 重复下放、上提过滤和清洗，测胶筒磨损，检查滤网及套筒； 复测收集率和清洗后压差。 & 改变上提速度，测滤液体积、杂质质量及时间； 比较每分钟过滤量和收集量，并核对压差与收集率。 \\
+
+可变径刮管工具 & 重复张开、刮削、收回，测刮板磨损； 统计正常张开收回的次数比例，复测清除比例。 & 记录张开、刮削和收回时间，称量清除质量； 比较达到清洁要求的总时间及每分钟清除量。 \\
+
+“三合一”脉冲式冲刮刷工具 & 连续运行，测喷嘴、刮板、刷丝磨损，记录功能异常； 复测清除比例或筛管流量恢复率。 & 分组测量达到规定清砂率、附着物清除率及筛管流量恢复率所需的时间 \\
+
+\bottomrule\end{tabular}\end{table}
+
+\subsection{试验装置与测量位置}
+
+\label{sec:r46-5.1.2}
+
+试验系统包括机械主机、工具和管段的固定装置、供液循环部分及控制系统，整体模型见图\ref{decf6-1}。机械主机带动工具旋转和前后移动，泵组为工具提供试验用液体。天平、量具和相机分别用于称重、测量尺寸和记录试验前后的状态。
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-14.png}%
+
+\caption{井筒清洁关键工具评价系统整体模型}\label{decf6-1}\end{figure}
+
+将试验管段固定在支架上，工具与驱动装置连接，安装关系见图\ref{decf6-2}。工具轴线与管段轴线对齐，固定部位避开需要清洁和测量的区域。管壁附着物可布置在可拆卸的管段或内壁试片上，便于清洁前后称重和拍照。
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-15.png}%
+
+\caption{机械主机与工具及管段固定装置}\label{decf6-2}\end{figure}
+
+图\ref{decf6-3}标出了工具安装位置及推拉力、扭矩的测量位置。以洁净管段的通过阻力和扭矩为基准，记录工具刮刷时的推拉力、扭矩、转速、移动距离和时间。
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-16.png}%
+
+\caption{工具安装与测量位置示意}\label{decf6-3}\end{figure}
+
+泵送试验的供液与测量关系见图\ref{decf6-4}。液体由水箱经泵和流量计进入试验管段，出口液体全部经过颗粒收集装置后返回水箱。P1、P2分别测量试验管段入口、出口压力，其差值反映这两个测点之间的压力损失。工具上留下的颗粒、出口收集的颗粒和管路内沉积的颗粒分别称重。
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-17.png}%
+
+\caption{泵送试验的供液与测量示意}\label{decf6-4}\end{figure}
+
+图\ref{decf6-3}依据设备模型简化绘制；图\ref{decf6-4}说明泵送试验所需的接管关系，测点、颗粒收集装置及接口按试验配套设置。颗粒可在停泵泄压后预先加入；需要运行中加料时，采用与试验压力相适应的密闭加料装置，记录实际进入管段的颗粒质量。
+
+多功能过滤工具在停泵上提时开展过滤试验，按\ref{sec:r46-5.1.6}设置观察段、过滤组件进出口取压和滤液收集，分别测量实际滤液量及过滤压差。测筛管流量恢复情况时，另用密封套筒使液体穿过筛管过滤层，方法见\ref{sec:r46-5.1.8}。采用压力传感器及采集系统记录脉冲压力随时间的变化，传感器响应速度和采样频率应满足脉冲测量要求，并记录传感器安装位置。
+
+\subsection{试验准备与通用步骤}
+
+\label{sec:r46-5.1.3}
+
+（1）准备工具和试验材料
+
+记录工具型号、部件状态、试验管径和清洁段长度。刮刷试验统一垢层材料、初始质量、厚度和固化条件，设置浸泡对照组测量自然脱落量。铁屑和杂质按材质、粒径分组称量。各组采用相同的清洗、排液和干燥方法。
+
+（2）安装并运行
+
+检查工具固定、管路连接和测量仪器，先用清洁管段或不含颗粒的液体运行，再按各工具的步骤试验。记录实际转速、移动速度、流量、压力和时间，并注明刮板张开、收回、开始过滤、停止运行等时刻。比较某一参数的影响时，其余主要条件保持一致。试验前明确停止条件，如刮板不能收回、喷头持续停转或清洁效果低于约定要求。
+
+（3）收集并测量
+
+停机后拍摄管壁、工具和工作部件，收集残留物并称量。清洁效果试验使用初始污染程度相当的管段。耐用性试验连续使用同一部件，跟踪累计行程、循环次数及性能变化，以达到规定失效条件时的累计使用量表示寿命。记录各组重复次数、平均值和范围，分列维修与更换记录。
+
+\subsection{“四合一”通刮刷磁工具测试评价工艺}
+
+\label{sec:r46-5.1.4}
+
+图\ref{decf6-5}中，通井试验记录通过阻力，刮刷试验称量管壁残留物，磁吸试验称量工具吸附的铁屑。三项试验分别进行。
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-18.png}%
+
+\caption{“四合一”工具通井、刮刷与磁吸分项试验}\label{decf6-5}\end{figure}
+
+（1）管内通过与刮刷清洁试验
+
+先使工具以规定速度通过清洁套管，记录所需推拉力的最大值及卡阻或摩擦突然增大的位置。随后换入带附着物的管段，在规定转速、移动速度和供液条件下完成相同距离或相同时间的刮刷，称量清洁前后的附着物。沿管段长度和圆周选定相同位置拍照，检查是否存在连续未清洁区域。
+
+用清洁前的附着物质量减去残留质量，得到清除质量，再除以清洁前的质量，按式（\ref{dece1}）计算附着物清除率。
+
+\begin{equation}\label{dece1}\eta_c=\frac{m_0-m_r}{m_0}\times100\%\end{equation}
+
+式中，$\eta_c$为附着物清除率，\%；$m_0$、$m_r$分别为清洁前和清洁后的附着物质量，单位为g，且$m_0$大于零。同一管段或试片按相同干燥或含液条件称量；采用图像或尺寸测量时，以同一位置的附着物面积或厚度变化说明清洁效果。
+
+前述试验中，刮板在硬垢上形成沟槽，毛刷带出蜡质和细屑。整机试验据此同时检查垢层清除量和管壁残留分布。
+
+以最大推拉力和卡阻位置评价通过性。沿管段轴向和周向记录漏刮带的位置及范围，检查刮板与毛刷的贴壁情况。
+
+（2）磁吸模块拉脱力与整机铁屑吸附试验
+
+图\ref{decf6-6}所示的轴向拉脱装置用于测量强磁模块的静态吸附力。将45号钢圆柱试件与磁体贴合，沿轴向拉至脱离，记录拉力峰值。
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-19.png}%
+
+\caption{“四合一”工具强磁模块轴向拉脱试验原理与装置}\label{decf6-6}\end{figure}
+
+整机试验在规定流量和工具移动速度下定量加入铁屑，完成规定行程后称量磁吸部件上的铁屑。按式（\ref{dece2}）计算吸附率，并以吸附量、流出量与管路沉积量之和核对投入总量。
+
+（3）耐用性试验
+
+在相同转速、移动速度和接触条件下反复刮刷，记录工具在管内往返运动的总行程，定期更换初始条件相当的附着物管段。在固定位置测量刮板刃口尺寸和刷丝长度，以使用前后尺寸的减小量表示磨损，记录刷丝脱落、弹簧不能回位及磁体松动情况。
+
+在相同条件下复测附着物清除率和铁屑吸附率，比较两项指标相对初始值的变化，并与累计刮刷行程和部件磨损量对应。
+
+（4）作业效率试验
+
+在初始垢层相当的管段上分别设置不同刮刷时间，称量各组残留物。以清除质量除以刮刷时间计算每分钟清除量（g/min），并记录达到规定清除率的最短实测时间。
+
+计时从工具进入清洁区开始刮刷起，到停止刮刷或离开清洁区止。拆装、称量时间另列。
+
+\subsection{大容量强磁吸附工具测试评价工艺}
+
+\label{sec:r46-5.1.5}
+
+图\ref{decf6-7}中，甲、乙两组采用相同的投屑量和运动条件。甲组在吸附结束时称量，乙组在冲洗和上提后称量，分别评价吸附能力和最终回收效果。
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-20.png}%
+
+\caption{大容量强磁工具吸附与回收分组试验}\label{decf6-7}\end{figure}
+
+（1）流动液体中的铁屑吸附试验
+
+将清洁后的工具安装在试验管段内，在规定流量和移动条件下定量加入铁屑。达到规定时间或行程后停止加屑，结束本阶段运行。采用带屑工具称重并扣除清洁工具质量的方法，测定已吸附的铁屑质量；称重采用相同排液条件。分别收集流出的铁屑及管段内未吸附的铁屑，称重并核对投入总量。按式（\ref{dece2}）计算铁屑吸附率。
+
+\begin{equation}\label{dece2}\eta_r=\frac{m_c}{m_{in}}\times100\%\end{equation}
+
+式中，$\eta_r$为铁屑吸附率，\%；$m_c$为吸附阶段结束时工具吸附的铁屑质量；$m_{in}$为实际进入试验管段的铁屑总质量，质量单位均为g，且$m_{in}$大于零。同一批铁屑重复循环时，投入质量只计一次。按粒径分组计算时，分子和分母均取该组质量。
+
+两组铁屑的材质、粒径组成与投入质量保持一致。吸附率和回收率均以各组实际投入的铁屑质量为分母。
+
+（2）铁屑回收、保留与容量试验
+
+乙组停止加屑后，改用不含铁屑的同种液体，按规定流量冲洗，按规定速度和行程上提。按相同排液条件称量工具，扣除工具自重，得到最终带出的铁屑质量。回收率为带出质量占乙组投入质量的百分比。分别收集流出和残留铁屑，核对质量平衡。
+
+保留率用于评价冲洗和上提过程中铁屑的保持能力。在同一次试验中，测量冲洗前的吸附质量和上提后的带出质量。以前者为基准，计算后者所占的百分比，初始吸附质量须大于零。
+
+容量试验使用同一工具分批加入铁屑，批次间不清理磁体。每批记录累计投入量、吸附量、冲洗上提后的保留质量及管段压差。以保留率和压差均符合规定时的最大保留质量表示容屑能力，注明粒径组成、流量、上提速度和停止原因。
+
+（3）耐用性试验
+
+每次完成吸附铁屑、冲洗上提、清理和重新安装，计为一次使用。保持铁屑组成、投入量、吸附时间、冲洗条件及上提速度和行程一致，定期测量磁体保护件同一位置的尺寸，以使用前后的尺寸减小量表示磨损，并检查磁体是否破损或松动。
+
+清理后按初始条件复测吸附率和保留率，记录与初始值的差（百分点）。结合保护件磨损量和磁体状态，评价两项指标随使用次数的变化。
+
+（4）作业效率试验
+
+各组采用相同组成和投入质量的铁屑，在选定流量或移动速度下完成吸附，再按相同冲洗条件和上提行程运行。记录从吸附开始至冲洗上提结束的实际运行时间，冲洗与上提同时进行时只计一次。称量最终随工具带出的铁屑，以其质量除以实际运行分钟数，得到每分钟带出量，单位为g/min。中途称量、清理及重新安装时间另列。
+
+在相同投料量下比较各组单位时间带出量和回收率，并称量冲洗液中的脱落铁屑，确定冲洗阶段的铁屑损失量。
+
+\subsection{多功能过滤工具测试评价工艺}
+
+\label{sec:r46-5.1.6}
+
+图\ref{decf6-8}以工具为参照。停泵上提时，管内液体相对工具反向流动。分别测量过滤组件进、出液侧压力，并在出口计量滤液。
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-21.png}%
+
+\caption{多功能过滤工具上提时的相对流向与压差测点}\label{decf6-8}\end{figure}
+
+（1）下放与上提时的过滤功能检查
+
+将工具装入充满试验液体的配套管段，先模拟下放并通液，再停泵按规定速度上提。观察扶正套筒是否移动到位，检查下放时过滤通道能否关闭、上提时能否打开，记录通道不能打开、不能关闭或套筒卡住的次数和位置。
+
+检查胶筒与管壁的贴合情况。胶筒是工具外侧与套管内壁接触的弹性密封件；上提过滤时，通过配套观察段检查液体是否从胶筒与管壁之间的间隙通过，并记录胶筒磨损、开裂或局部未贴住管壁的位置。以通道打开并实际开始过滤的时刻作为后续计时起点。
+
+（2）杂质过滤和收集容量试验
+
+将各粒径组的杂质分别称重，加入试验管段。停泵上提，确认过滤通道打开。试验结束后，分别称量工具内截留、出口流出及管路残留的杂质，核对三者之和与投入质量。
+
+过滤压差取进液侧压力与出液侧压力之差（$P_1-P_2$）。测点不等高时，先校正液柱压差。测压管路应避开工具和套筒的运动范围。
+
+对每个粒径组，按工具收集质量占该组投入质量的百分比计算收集率。总收集率按全部杂质的收集质量与投入质量计算。各组保持相同的管径、上提行程和初始杂质分布。
+
+各组均从清洁状态开始，保持上提速度和行程一致，逐组增加杂质投入量。以收集率达到要求且过滤压差处于允许范围内的最大实测收集质量评价容屑能力，同时列出该组的颗粒组成、收集率和压差。
+
+装有破裂盘的工具另行记录保护通道的开启压差和通流状态。按开启时刻分别统计正常过滤阶段与保护通道开启后的流量和收集质量，单列胶筒密封检查结果。
+
+（3）耐用性试验
+
+每次完成下放、上提过滤、排出杂质、清洗和重新安装，计为一次使用。保持杂质组成、投入量及上提条件一致，定期在相同卸载条件下测量胶筒同一位置的外径或厚度，以尺寸减小量表示磨损；检查胶筒开裂、滤网破损或变形，以及扶正套筒卡住、不能复位等情况。
+
+清洗后按最初条件重新测量各组杂质的收集率，计算其与初始值的差，单位为百分点；再用不含颗粒的相同液体，在相同过滤流量和取压位置下测量压差。结合胶筒磨损、滤网状态、收集效果变化及通道开闭异常，评价重复使用后的性能。破裂盘动作试验使用规定规格的新件，并与日常重复使用次数分开记录。
+
+（4）作业效率试验
+
+在相同管径、杂质组成、投入量和上提行程下改变上提速度，测量实际通过过滤组件的液体体积、收集的杂质质量和过滤时间。计时从通道打开并开始过滤起，到规定上提行程结束止，排出杂质、清洗和安装时间另列。
+
+每分钟过滤量为实际滤液体积除以过滤分钟数，单位为L/min；每分钟收集量为工具内杂质质量除以同一过滤时间，单位为g/min。将两项结果与杂质收集率、过滤组件进出口压差共同报告，比较不同上提速度下的作业效率。滤液量由过滤出口单独计量，供液泵排量另列。
+
+\subsection{可变径刮管工具测试评价工艺}
+
+\label{sec:r46-5.1.7}
+
+图\ref{decf6-9}按工具通过限径段、在工作段张开刮削、收回后再次通过限径段的顺序布置试验。两次通过时在同一位置测量阻力。
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-22.png}%
+
+\caption{可变径刮管工具通过、刮削与复位试验}\label{decf6-9}\end{figure}
+
+（1）刮板张开与收回试验
+
+先让刮板处于收回状态，使工具通过模拟狭窄位置的管段，再进入工作管段。按工具规定的程序投球、加压，使刮板张开，记录工具两端压力和刮板变化，测量张开后的外径。结束后按规定程序收回刮板，测量收回后的外径，并让工具再次通过狭窄管段，检查能否顺利退出。
+
+以入口压力减去出口压力计算压差，分别列出开始张开、张开到位和收回时的压差及外径，保留未完全张开、卡住和不能完全收回的记录。需要剪断销钉才能启动的试次使用同规格新销钉，与启动后可重复张开、收回的试次分开统计。不同管径的刮削试验采用实际承担该管径清洁任务的部件。
+
+（2）管壁刮削试验
+
+在带附着物的管段内张开刮板，按规定的移动速度及工具允许的旋转方式运行。对同一管段按相同干燥或含液条件称量，清洁前的附着物质量减去清洁后的残留质量，即为清除质量；再除以清洁前的附着物质量并乘以100\%，得到附着物清除率，初始质量须大于零。
+
+沿套管圆周标记测点，在刮削前后从相同位置拍照，记录残留带的方位与长度。将刮刀张开外径、刮削痕迹与残留分布对照，识别局部漏刮，并结合清除率评价刮削效果。
+
+（3）耐用性试验
+
+重复张开、刮削和收回动作，记录总刮削行程。以刮板张开到位、收回后顺利通过限径段为一次成功循环。动作成功率为成功循环次数占全部试验次数的百分比。
+
+定期测量刮板磨损量、销轴间隙和收回外径，复测附着物清除率。按累计循环次数比较动作成功率、部件磨损和清除率的变化，另行登记剪切销钉更换次数。
+
+（4）作业效率试验
+
+使用长度和初始附着物一致的管段，记录张开、刮削和收回时间，称量清除的附着物。从开始执行刮板张开程序计时，到刮板收回且确认可以通过狭窄管段止。每分钟清除量（g/min）为清除质量除以总运行分钟数。
+
+达到相同清洁要求时，比较总运行时间和每分钟清除量。首次投球启动与启动后的重复使用分组比较，停机重新装配及称量时间另列。
+
+\subsection{“三合一”脉冲式冲刮刷工具测试评价工艺}
+
+\label{sec:r46-5.1.8}
+
+图\ref{decf6-10}中，冲砂和刮刷分别称量残砂与残垢。筛管疏通试验则在相同压差下，对比洁净、堵塞和清洗后三种状态的流量。
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-23.png}%
+
+\caption{“三合一”工具分项称量与筛管流量测量}\label{decf6-10}\end{figure}
+
+（1）整套工具运行检查
+
+按实际连接顺序装配毛刷刮管器、液压刮管器、脉冲发生器和旋转喷头，改变供液流量，检查是否产生脉冲、喷头是否连续旋转、刮板能否张开和收回。记录压力随时间变化的曲线、喷头转速和刮板动作，确认各部分连接后能否正常工作，并检查整套工具能否通过相应管段。
+
+压力变化和喷头转速用于检查工具运行情况；管壁清洁和筛孔疏通效果按下述试验评价。
+
+（2）冲砂、管壁刮刷与筛管疏通试验
+
+依据前述砂床运移试验，选取砂床前缘位置和床高作为冲砂过程的观测指标。各组统一砂样粒径、铺砂长度、初始床高和管段倾角。冲洗后干燥称量残砂，以清除砂量占初始砂量的百分比计算清砂率，并收集排出砂样核对砂量平衡。
+
+刮刷试验选用初始垢层材料、厚度和质量相当的套管，在规定的转速、移动速度和排量下完成相同行程。按式（\ref{dece1}）计算附着物清除率，并在相同位置拍照，检查刮刀与毛刷作用后有无连续残留带。
+
+将筛管装入密封套筒，封住端部绕流通道，使液体穿过过滤层。在相同液体、温度、流向及筛管内外压差下，测量洁净、堵塞及清洁后的筛管流量，流量恢复率按式（\ref{dece3}）计算。
+
+\begin{equation}\label{dece3}\eta_f=\frac{Q_1-Q_b}{Q_0-Q_b}\times100\%\end{equation}
+
+式中，$\eta_f$为筛管流量恢复率，\%；$Q_0$、$Q_b$、$Q_1$分别为洁净、堵塞和清洁后的筛管流量，单位为L/min，且$Q_0$大于$Q_b$。该比例表示堵塞所损失流量的恢复程度，三次流量与计算结果一并列出。
+
+单独计量穿过筛管过滤层的液体，清洁循环排量另列；检查筛管破损和绕流泄漏。
+
+（3）耐用性试验
+
+在规定流量和运动条件下持续运行，定期停机检查，累计时间、刮刷行程和刮板张开收回次数。在相同位置测量喷嘴孔径增大量、刮板刃口尺寸减小量及刷丝缩短量，记录脉冲消失、喷头停转和刮板收回异常。
+
+用初始污染或堵塞程度相当的新管段，按最初条件复测附着物清除率或筛管流量恢复率，与初始值的差以百分点表示。结合零件磨损及清洁效果随累计时间的变化评价耐用性。
+
+（4）作业效率试验
+
+铺砂管段、带垢套管和堵塞筛管分别设置不同作业时间，组内保持初始条件一致。计时从工具按规定工况开始作业起，至完成该次清洁止。拆装、称量与流量复测时间另列。
+
+分别比较达到规定清砂率、附着物清除率和筛管流量恢复率所需的时间。冲砂和刮刷还可按清除质量与作业时间之比计算单位时间清除量（g/min）。各项指标分开报告，便于识别延长作业时间后改善最明显的环节。
+
+\subsection{试验结果与记录}
+
+\label{sec:r46-5.1.9}
+
+试验记录以工具编号、管段和试次为索引，列出初始条件、运行参数、实测值和评价结果，附同一位置的清洁前后照片。重复试验汇总次数、平均值和范围。将部件磨损量、清洁效果与累计行程或循环次数对应，评价耐用性。按有效作业时间比较清洁效率。
+
+\section{套磨铣工具多性能预测模型}
+
+\label{sec:r46-5.2}
+
+\subsection{建模对象与计算流程}
+
+\label{sec:r46-5.2.1}
+
+套磨铣作业的选参依据是钻速、扭矩和磨损。第四章的实验表明，同一钻压和转速组合下，工具类型与工件材料不同，三项性能也有差异。因此，项目组按工具类型、规格和工件材料分别建模。
+
+110 mm工具分为平底式磨铣45号钢、刀翼式磨铣45号钢、套铣45号钢和套铣铸铁四组，每组90个工况。146 mm套铣42CrMo钢为第五组，共18个工况。各组以钻压和转速为输入，用交叉验证选定算法后，利用本组全部实验数据分别拟合三项性能，在实验参数范围内预测候选组合。
+
+每个工况的钻压、转速及对应的三项实测值作为一个样本。五折交叉验证按工况划分，三项性能共用相同的训练集和测试集。146 mm组共有18个样本，每项性能均得到18个与实测值一一对应的交叉验证预测值。
+
+\subsection{六种算法比较与模型确定}
+
+\label{sec:r46-5.2.2}
+
+比较多层感知机（MLP）、支持向量回归（SVR）、K近邻回归（KNN）、决策树（DT）、随机森林（RF）和梯度提升回归树（GBDT）。采用五折交叉验证，在各训练集内进行三折交叉验证调参；标准化参数只由当次训练数据确定。六种算法使用相同的外层划分，汇总测试折预测后计算R${}^2$、RMSE和综合归一化误差。
+
+为消除量纲差异，将每项性能的均方根误差（RMSE）除以该项实测值的标准差，再对三项归一化误差取平方平均值并开方，得到综合归一化均方根误差（NRMSE），见式（\ref{dece4}）。该值越小，表示三项性能的综合预测误差越小。六种算法的比较结果见表\ref{dect6-3}。
+
+\begin{equation}\label{dece4}E=\sqrt{\frac{e_v^2+e_T^2+e_w^2}{3}}\end{equation}
+
+\begin{table}[H]\centering\caption{六种算法在五组数据上的综合NRMSE}\label{dect6-3}
+
+\setstretch{1.05}\fontsize{10.5}{13}\selectfont\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.18}
+
+\begin{tabular}{@{}>{\centering\arraybackslash}m{\dimexpr 0.13\linewidth-3.9pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.16\linewidth-4.8pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.16\linewidth-4.8pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.19\linewidth-5.7pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.18\linewidth-5.4pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.18\linewidth-5.4pt\relax}@{}}\toprule
+
+算法 & 平底式 45号钢 & 刀翼式 45号钢 & 110 mm套铣 45号钢 & 110 mm套铣 铸铁 & 146 mm套铣 42CrMo \\\midrule
+
+MLP & 0.244 & 0.267 & 0.387 & 0.317 & 0.604 \\
+
+SVR & 0.274 & 0.264 & 0.405 & 0.311 & 0.693 \\
+
+KNN & 0.272 & 0.293 & 0.410 & 0.337 & 0.585 \\
+
+DT & 0.313 & 0.336 & 0.466 & 0.421 & 0.859 \\
+
+RF & 0.266 & 0.300 & 0.397 & 0.357 & 0.640 \\
+
+GBDT & 0.261 & 0.314 & 0.373 & 0.328 & 0.649 \\
+
+\bottomrule\end{tabular}\end{table}
+
+按表\ref{dect6-3}的分组顺序，五组实验分别选用MLP、SVR、GBDT、SVR和KNN。其中，刀翼式磨铣45号钢和套铣铸铁两组均选用SVR。146 mm套铣组中，KNN的三项性能综合NRMSE为0.585，在六种算法中最低。
+
+\begin{table}[H]\centering\caption{五组所选模型的交叉验证RMSE}\label{dect6-4}
+
+\setstretch{1.05}\fontsize{10.5}{13}\selectfont\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.18}
+
+\begin{tabular}{@{}>{\centering\arraybackslash}m{\dimexpr 0.26\linewidth-6.24pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.14\linewidth-3.36pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.18\linewidth-4.32pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.17\linewidth-4.08pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.25\linewidth-6.0pt\relax}@{}}\toprule
+
+工具与材料 & 模型 & 钻速 mm/min & 扭矩 N·m & 磨损及单位 \\\midrule
+
+平底式/45号钢 & MLP & 0.434 & 2.276 & 0.107 g \\
+
+刀翼式/45号钢 & SVR & 0.530 & 2.696 & 0.117 g \\
+
+套铣/45号钢 & GBDT & 0.909 & 4.515 & 0.415 g \\
+
+套铣/铸铁 & SVR & 0.909 & 5.562 & 0.733 g \\
+
+146 mm套铣/42CrMo & KNN & 0.123 & 1154.107 & 0.056 mm \\
+
+\bottomrule\end{tabular}\end{table}
+
+\subsection{三项性能预测与误差分析}
+
+\label{sec:r46-5.2.3}
+
+\begin{table}[H]\centering\caption{五组所选模型的交叉验证R${}^2$}\label{dect6-5}
+
+\setstretch{1.05}\fontsize{10.5}{13}\selectfont\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.18}
+
+\begin{tabular}{@{}>{\centering\arraybackslash}m{\dimexpr 0.27\linewidth-6.48pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.16\linewidth-3.84pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.16\linewidth-3.84pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.16\linewidth-3.84pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.25\linewidth-6.0pt\relax}@{}}\toprule
+
+工具与材料 & 钻速R${}^2$ & 扭矩R${}^2$ & 磨损R${}^2$ & 综合NRMSE \\\midrule
+
+平底式/45号钢 & 0.976 & 0.850 & 0.994 & 0.244 \\
+
+刀翼式/45号钢 & 0.967 & 0.831 & 0.994 & 0.264 \\
+
+套铣/45号钢 & 0.961 & 0.681 & 0.940 & 0.373 \\
+
+套铣/铸铁 & 0.929 & 0.850 & 0.931 & 0.311 \\
+
+146 mm套铣/42CrMo & 0.623 & 0.827 & 0.524 & 0.585 \\
+
+\bottomrule\end{tabular}\end{table}
+
+110 mm四组模型中，钻速和磨损量的交叉验证R${}^2$分别为0.929～0.976和0.931～0.994，扭矩为0.681～0.850。146 mm组钻速、扭矩和磨损高度的R${}^2$分别为0.623、0.827和0.524，其中扭矩预测与实测值的一致性最高。表\ref{dect6-4}列出各项误差，表\ref{dect6-5}列出决定系数。
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-24.png}%
+
+\caption{五组实验的钻速、扭矩和磨损实测值与交叉验证预测值}\label{decf6-11}\end{figure}
+
+图\ref{decf6-11}中每项性能包含378对实测值与预测值。各组采用本组实测值的最大值和最小值对两者作相同的归一化处理，便于在同一坐标系中比较。散点越接近虚线，预测值越接近实测值。表\ref{dect6-4}所列均方根误差保留各项性能的原始单位。
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-25.png}%
+
+\caption{146 mm套铣实验实测值与KNN交叉验证预测值对比}\label{decf6-12}\end{figure}
+
+图\ref{decf6-12}逐项对照146 mm套铣的18组实验数据和交叉验证预测值。钻速、扭矩和磨损高度的均方根误差分别为0.123 mm/min、1154.11 N·m和0.056 mm。上述误差与性能指标采用相同单位，便于评估候选组合与筛选限值之间的差距。
+
+\section{多目标作业参数优选方法}
+
+\label{sec:r46-5.3}
+
+\subsection{参数域预测与Pareto筛选}
+
+\label{sec:r46-5.3.1}
+
+110 mm四组在2～20 kN、20～100 r/min范围内搜索；146 mm组在20～35 kN、60～180 r/min范围内搜索。各维度取81个等间隔水平，每组形成6561个预测组合。以钻速最大、扭矩和磨损最小为三个目标：若另一组合的钻速不低、扭矩和磨损均不高，且至少一项更优，则原组合被支配；保留所有未被支配的组合构成Pareto候选集。
+
+\subsection{性能条件与综合评价}
+
+\label{sec:r46-5.3.2}
+
+按各组预测值的分布，取钻速的第60百分位数为下限，取扭矩和磨损的第80百分位数为上限。从Pareto候选集中保留同时满足三项条件的组合。表\ref{dect6-6}列出各组的筛选限值和候选数量。
+
+\begin{table}[H]\centering\caption{Pareto候选数量与性能筛选条件}\label{dect6-6}
+
+\setstretch{1.05}\fontsize{10.5}{13}\selectfont\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.18}
+
+\begin{tabular}{@{}>{\centering\arraybackslash}m{\dimexpr 0.23\linewidth-6.9pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.12\linewidth-3.6pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.15\linewidth-4.5pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.17\linewidth-5.1pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.16\linewidth-4.8pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.17\linewidth-5.1pt\relax}@{}}\toprule
+
+工具与材料 & 非支配数 & 满足条件数 & 最低钻速 mm/min & 最大扭矩 N·m & 最大磨损 \\\midrule
+
+平底式/45号钢 & 3830 & 464 & 8.0017 & 31.20 & 5.5487 g \\
+
+刀翼式/45号钢 & 2642 & 84 & 7.2599 & 31.17 & 5.5244 g \\
+
+套铣/45号钢 & 3226 & 720 & 10.1970 & 57.93 & 7.1611 g \\
+
+套铣/铸铁 & 141 & 24 & 6.7816 & 63.64 & 8.4042 g \\
+
+146 mm套铣/42CrMo & 779 & 230 & 0.7324 & 7555.36 & 0.4168 mm \\
+
+\bottomrule\end{tabular}\end{table}
+
+按各组全部有效预测值的最大值和最小值对三项性能归一化。钻速越高得分越高，扭矩和磨损越低得分越高。本次采用均衡控载方案，按钻速、扭矩、磨损依次赋予30\%、45\%、25\%的权重，按式（\ref{dece5}）计算综合得分。
+
+\begin{equation}\label{dece5}S=0.30z_v+0.45z_T+0.25z_w\end{equation}
+
+在均衡控载方案下，先按综合得分比较满足要求的候选组合，再以钻压0.5 kN、转速5 r/min为步长重新计算。两次计算采用相同的筛选限值、归一化范围和权重。各组推荐参数及预测值见表\ref{dect6-7}。
+
+\subsection{五组推荐参数与性能权衡}
+
+\label{sec:r46-5.3.3}
+
+\begin{table}[H]\centering\caption{五组离散推荐参数及模型预测性能}\label{dect6-7}
+
+\setstretch{1.05}\fontsize{10.5}{13}\selectfont\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.18}
+
+\begin{tabular}{@{}>{\centering\arraybackslash}m{\dimexpr 0.25\linewidth-7.5pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.12\linewidth-3.6pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.12\linewidth-3.6pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.16\linewidth-4.8pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.16\linewidth-4.8pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.19\linewidth-5.7pt\relax}@{}}\toprule
+
+工具与材料 & 钻压 kN & 转速 r/min & 钻速 mm/min & 扭矩 N·m & 磨损 \\\midrule
+
+平底式/45号钢 & 10 & 95 & 8.091 & 30.10 & 3.316 g \\
+
+刀翼式/45号钢 & 11.5 & 95 & 7.385 & 27.41 & 3.376 g \\
+
+套铣/45号钢 & 17.5 & 60 & 13.205 & 51.62 & 6.838 g \\
+
+套铣/铸铁 & 10 & 100 & 7.006 & 43.19 & 4.823 g \\
+
+146 mm套铣/42CrMo & 25 & 75 & 0.754 & 2743.58 & 0.313 mm \\
+
+\bottomrule\end{tabular}\end{table}
+
+平底式磨铣45号钢的代表组合为10 kN、95 r/min，预测钻速8.091 mm/min；刀翼式磨铣45号钢为11.5 kN、95 r/min，预测钻速7.385 mm/min。两组通过不同钻压匹配较高转速，并同时满足各自的扭矩与质量磨损条件。相应性能权衡见图\ref{decf6-13}、图\ref{decf6-14}。
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-26.jpg}%
+
+\caption{平底式磨铣45号钢的性能权衡与推荐组合}\label{decf6-13}\end{figure}
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-27.jpg}%
+
+\caption{刀翼式磨铣45号钢的性能权衡与推荐组合}\label{decf6-14}\end{figure}
+
+110 mm套铣45号钢和铸铁的推荐组合分别为17.5 kN、60 r/min和10 kN、100 r/min（图\ref{decf6-15}、图\ref{decf6-16}）。同一规格工具加工不同材料时，推荐钻压和转速均有变化，工件材料是选择预测模型的依据之一。
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-28.jpg}%
+
+\caption{110 mm套铣45号钢的性能权衡与推荐组合}\label{decf6-15}\end{figure}
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-29.jpg}%
+
+\caption{110 mm套铣铸铁的性能权衡与推荐组合}\label{decf6-16}\end{figure}
+
+\subsection{146 mm套铣优选算例}
+
+\label{sec:r46-5.3.4}
+
+146 mm套铣42CrMo钢的推荐组合为25 kN、75 r/min。在6561个预测组合中，779个为非支配组合，230个同时满足三项性能要求（图\ref{decf6-17}）。按钻压0.5 kN、转速5 r/min的步长复算775个组合，得到35个满足限值的非支配组合，按综合得分确定推荐值（图\ref{decf6-18}）。
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-30.jpg}%
+
+\caption{146 mm套铣的性能权衡与候选工况}\label{decf6-17}\end{figure}
+
+图\ref{decf6-19}给出了75 r/min下三档钻压的模型预测结果。20 kN组钻速低于下限，35 kN组磨损高度超过上限，25 kN组三项性能均满足要求。与35 kN组相比，25 kN组钻速降低18.1\%，扭矩和磨损高度分别降低35.5\%和32.3\%。对应工况的实测值见表\ref{dect5-7}，模型预测误差见图\ref{decf6-12}。
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-31.jpg}%
+
+\caption{146 mm套铣从全域预测到离散推荐的参数筛选区域}\label{decf6-18}\end{figure}
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-32.png}%
+
+\caption{转速75 r/min时三档钻压的预测值与筛选限值（虚线）}\label{decf6-19}\end{figure}
+
+\section{性能预测与作业参数优选软件}
+
+\label{sec:r46-5.4}
+
+\subsection{正向预测与反向筛选}
+
+\label{sec:r46-5.4.1}
+
+参数优选软件支持正向预测和反向筛选。正向预测以钻压和转速为输入，输出钻速、扭矩和磨损。反向筛选以钻速下限、扭矩及磨损上限为条件，按作业目标对候选组合排序。表\ref{dect6-8}列出146 mm套铣42CrMo钢的输入与输出。
+
+\begin{table}[H]\centering\caption{146 mm套铣正向预测与目标筛选算例}\label{dect6-8}
+
+\setstretch{1.05}\fontsize{10.5}{13}\selectfont\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.18}
+
+\begin{tabular}{@{}>{\centering\arraybackslash}m{\dimexpr 0.17\linewidth-2.04pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.32\linewidth-3.84pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.51\linewidth-6.12pt\relax}@{}}\toprule
+
+计算方式 & 输入条件 & 输出与评价 \\\midrule
+
+正向预测 & 146 mm套铣/42CrMo；25 kN、75 r/min & 钻速0.754 mm/min；扭矩2743.58 N·m；磨损高度0.313 mm \\
+
+目标筛选 & 最低钻速0.7324 mm/min；最高扭矩7555.36 N·m；最大磨损高度0.4168 mm；权重0.30/0.45/0.25 & 在20～35 kN、60～180 r/min内筛选，并在离散网格重新比较，代表组合为25 kN、75 r/min \\
+
+\bottomrule\end{tabular}\end{table}
+
+\subsection{作业目标与参数选择}
+
+\label{sec:r46-5.4.2}
+
+图\ref{decf6-20}列出三种作业目标对应的评分权重。均衡控载方案侧重控制扭矩，效率优先方案提高钻速的权重，低载低磨损方案提高扭矩与磨损的合计权重。表\ref{dect6-7}所列五组推荐值均采用均衡控载方案。
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-33.png}%
+
+\caption{套磨铣作业参数优选流程与三种作业目标的评分权重}\label{decf6-20}\end{figure}
+
+使用软件时，先按工具类型、规格和工件材料选择模型，再输入性能要求。将推荐钻压与转速同设备档位和允许载荷核对，确定作业参数。作业记录按井号和趟次保留进尺、扭矩及工具出井检查结果。
+
+\section{本章研究成果}
+
+\label{sec:r46-5.5}
+
+建立了五类井筒清洁工具的室内测试评价方法，以清除率、回收率和筛管流量恢复率等指标评价清洁效果，以重复作业后的性能变化评价耐用性，以单位时间清除量或达到清洁要求的时间评价作业效率。基于378个套磨铣实验工况建立了五组性能预测模型，开发了参数优选软件，给出了五组推荐钻压、转速及对应的性能预测值。
+
+\chapter{评价实验过程运转映射数字孪生技术研究}
+
+项目组构建了工具评价实验装置数字孪生系统，将设备动作、运行参数和三维模型置于同一监测界面。装置进给、回退和旋转时，三维模型随设备数据更新，运行曲线同步显示载荷、进尺和循环参数。
+
+系统联调从参数和动作两方面开展。参数比对选取钻压、转速和位移，动作对照选取主轴旋转、轴向往复及两者的复合运动。
+
+\section{数字孪生系统总体方案}
+
+\label{sec:r46-6.1}
+
+系统由物理层、通信层、数据层、模型层和应用层组成（表\ref{dect7-1}）。设备端采集运行参数并写入数据库，孪生端通过读取服务获取数据。位移与转速用于更新模型的位置和运动状态，钻压、扭矩等参数用于显示载荷变化。三维场景与参数曲线共用同一组设备数据。
+
+\begin{table}[H]\centering\caption{数字孪生系统组成及作用}\label{dect7-1}
+
+\setstretch{1.05}\fontsize{10.5}{13}\selectfont\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.18}
+
+\begin{tabular}{@{}>{\centering\arraybackslash}m{\dimexpr 0.21\linewidth-2.52pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.37\linewidth-4.44pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.42\linewidth-5.04pt\relax}@{}}\toprule
+
+层级 & 主要内容 & 承担的功能 \\\midrule
+
+物理层 & 台架、工具、工件及传感器 & 执行实验并测量运行参数 \\
+
+通信层 & 控制系统接口与数据读取服务 & 传送测量值、设备状态和时间 \\
+
+数据层 & 实时参数、实验信息和历史记录 & 整理、保存及查询实验数据 \\
+
+模型层 & 设备三维模型与运动部件 & 根据位移、转速更新运行状态 \\
+
+应用层 & 数据总览和实验场景界面 & 显示装置、监测参数及实验过程 \\
+
+\bottomrule\end{tabular}\end{table}
+
+以主机导轨为轴向位置基准，按实际装置布局建立驱动装置、试验台架和循环系统模型。夹持机构与导轨提供固定参照，进给机构和主轴分别反映工具的移动与旋转。
+
+\section{评价装置与虚拟模型构建}
+
+\label{sec:r46-6.2}
+
+实际装置通过动力驱动及进给机构完成工具旋转和轴向运动，夹持机构固定工具与工件，循环系统提供流体条件。虚拟场景对应建立驱动装置、主机导轨、夹持部件及循环设备，用于观察装置连接关系与工具所在位置。评价装置实物及数字孪生模型分别见图\ref{decf7-1}和图\ref{decf7-2}。
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-34.png}%
+
+\caption{井筒清洁工具评价实验装置实物}\label{decf7-1}\end{figure}
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-35.jpg}%
+
+\caption{评价实验装置数字孪生模型}\label{decf7-2}\end{figure}
+
+以进给机构的初始位置为基准，将设备轴向位移换算为模型位置。主轴转速驱动模型旋转，位移变化反映进给方向及换向位置。
+
+\section{运行数据接入与实验过程监测}
+
+\label{sec:r46-6.3}
+
+系统从设备端数据库读取运行参数，按实验时间更新三维场景和参数曲线。图\ref{decf7-3}显示评价装置、待测组件及运行监测界面。轴向位移与主轴转速驱动模型运动，载荷和循环参数用于分析实验过程。
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-36.png}%
+
+\caption{评价装置三维模型与实验运行参数监测界面}\label{decf7-3}\end{figure}
+
+观察轴向进给时，结合钻压、钻速和累计进尺判断推进是否连续。观察旋转切削时，对照转速与扭矩识别载荷变化。观察循环过程时，结合泵压和排量判断供液状态。
+
+\section{设备端与孪生端参数比对}
+
+\label{sec:r46-6.4}
+
+图\ref{decf7-4}和图\ref{decf7-5}为2026年9月30日现场联调画面。控制端的推拉力、主轴转速和轴向位移分别对应孪生端的钻压、转速和累计进尺。
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-37.png}%
+
+\caption{现场联调中的评价装置控制界面}\label{decf7-4}\end{figure}
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-38.png}%
+
+\caption{现场联调中的数字孪生运行界面}\label{decf7-5}\end{figure}
+
+表\ref{dect7-2}列出两端读数及其差值。控制端与孪生端的画面时间分别为11:32:53和11:32:54，位移统一换算为毫米。
+
+\begin{table}[H]\centering\caption{现场联调画面的对应参数}\label{dect7-2}
+
+\setstretch{1.05}\fontsize{10.5}{13}\selectfont\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.18}
+
+\begin{tabular}{@{}>{\centering\arraybackslash}m{\dimexpr 0.24\linewidth-5.76pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.19\linewidth-4.56pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.19\linewidth-4.56pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.19\linewidth-4.56pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.19\linewidth-4.56pt\relax}@{}}\toprule
+
+核对参数 & 设备端 & 孪生端 & 绝对差值 & 数值一致度 \\\midrule
+
+钻压/推拉力 & $-$7.0 kN & $-$7 kN & 0 kN & 100\% \\
+
+转速 & 50 r/min & 50 r/min & 0 r/min & 100\% \\
+
+位移/累计进尺 & 6040 mm & 6039.64 mm & 0.36 mm & 99.99404\% \\
+
+\bottomrule\end{tabular}\end{table}
+
+现场联调中，两端钻压均为$-$7 kN，转速均为50 r/min。设备端位移为6040 mm，孪生端累计进尺为6039.64 mm。按联调说明附页的计算方法，两端位移读数的一致度为99.99404\%。
+
+参数比对反映了联调时刻的载荷、旋转和进给状态。合同规定工具模拟轨迹与实际作业轨迹的重合度达到90\%以上。轨迹评价的对象是同一工具参考点随时间变化的位置序列。
+
+杭州多算科技有限公司于2026年10月8日出具的联调说明及参数比对附页见本章末图\ref{decf7-9}和图\ref{decf7-10}。
+
+\section{主轴旋转与轴向运动的虚实对照}
+
+\label{sec:r46-6.5}
+
+表\ref{dect7-3}列出三类动作的观察内容。设备录像和孪生系统录屏按同一轮动作配对，左侧为实验装置，右侧为三维模型。图\ref{decf7-6}通过轴杆标记对照主轴旋转，对照轴向往复时观察移动部件与导轨的相对位置。
+
+\begin{table}[H]\centering\caption{三类动作的设备与孪生端对照内容}\label{dect7-3}
+
+\setstretch{1.05}\fontsize{10.5}{13}\selectfont\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.18}
+
+\begin{tabular}{@{}>{\centering\arraybackslash}m{\dimexpr 0.18\linewidth-2.16pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.41\linewidth-4.92pt\relax}>{\centering\arraybackslash}m{\dimexpr 0.41\linewidth-4.92pt\relax}@{}}\toprule
+
+动作类型 & 设备端观察 & 孪生端对应 \\\midrule
+
+旋转 & 轴杆表面色纹转动；启动和停止状态 & 模型旋转状态及转速参数变化 \\
+
+前进后退 & 轴向位移、推进、换向及后退过程 & 运动部件位置与移动方向 \\
+
+前进后退加旋转 & 轴向移动与轴杆转动同时进行 & 平移与旋转的复合映射 \\
+
+\bottomrule\end{tabular}\end{table}
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-39.jpg}%
+
+\caption{主轴旋转的设备端与孪生端对照}\label{decf7-6}\end{figure}
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.25\textheight,keepaspectratio]{dec456-40.jpg}%
+
+\par\smallskip
+
+\includegraphics[width=.94\linewidth,height=.25\textheight,keepaspectratio]{dec456-41.jpg}%
+
+\par\smallskip
+
+\includegraphics[width=.94\linewidth,height=.25\textheight,keepaspectratio]{dec456-42.jpg}%
+
+\caption{轴向往复运动对照（自上而下为视频播放第0、14、28秒）}\label{decf7-7}\end{figure}
+
+图\ref{decf7-7}中，设备端的蓝色移动部件沿导轨向左移动，随后向右返回。孪生端从斜上方显示同一轮运动，沿导轨对照可以辨认进给与回退的先后顺序。
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-43.jpg}%
+
+\caption{轴向往复与主轴旋转的复合运动对照}\label{decf7-8}\end{figure}
+
+复合运动同时涉及主轴旋转和轴向位移。图\ref{decf7-8}将两个视角并列，便于在同一段录像中对照轴杆旋转状态和进给机构的位置变化。
+
+\section{实验评价应用与本章研究成果}
+
+\label{sec:r46-6.6}
+
+项目组完成了评价装置三维建模、运行数据接入和系统联调，实现了主轴旋转、轴向进给、停止和回退的虚实映射。系统将设备动作与钻压、转速、扭矩、钻速、进尺、泵压和排量关联，支持按实验时段复核加载、切削与循环过程。
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-44.jpg}%
+
+\caption{数字孪生系统联调及参数比对签章说明}\label{decf7-9}\end{figure}
+
+\begin{figure}[H]\centering
+
+\includegraphics[width=.94\linewidth,height=.72\textheight,keepaspectratio]{dec456-45.jpg}%
+
+\caption{参数比对及计算方法附页}\label{decf7-10}\end{figure}
+
+\clearpage\endgroup

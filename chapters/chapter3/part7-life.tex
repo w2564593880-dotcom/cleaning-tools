@@ -11,7 +11,8 @@
 \centering
 \caption{各工具评定部位的寿命裕度与按损伤折算的使用趟数}
 \label{tab:life-sum}
-\begin{tabularx}{\textwidth}{lCCCC}
+\renewcommand{\tabularxcolumn}[1]{m{#1}}
+\begin{tabularx}{\textwidth}{cCCCC}
 \hline
 工具 & 计算寿命 / 次 & 200 趟损伤 & 每趟损伤 & $D=0.5$ 对应趟数 \\
 \hline
@@ -36,7 +37,8 @@ S-N 曲线由抗拉强度经 Marin 系数估算，有限元取等幅循环与简
 \centering
 \caption{疲劳评定结果的主要不确定度来源}
 \label{tab:life-uncertain}
-\begin{tabularx}{\textwidth}{lCCC}
+\renewcommand{\tabularxcolumn}[1]{m{#1}}
+\begin{tabularx}{\textwidth}{cCCC}
 \hline
 来源 & 量级 & 对寿命的影响 & 本章处理 \\
 \hline
@@ -67,7 +69,8 @@ Miner 线性累积 & 试验分散 2$\sim$5 倍 & 无法修正 & 以 $D\le1.0$ �
 \centering
 \caption{各工具的薄弱部位、失效模式与更换判据}
 \label{tab:replace}
-\begin{tabularx}{\textwidth}{l>{\raggedright\arraybackslash}X l >{\raggedright\arraybackslash}X}
+\renewcommand{\tabularxcolumn}[1]{m{#1}}
+\begin{tabularx}{\textwidth}{cCcC}
 \hline
 工具 & 控制部位 & 失效模式 & 判据与处理 \\
 \hline
@@ -90,7 +93,8 @@ Miner 线性累积 & 试验分散 2$\sim$5 倍 & 无法修正 & 以 $D\le1.0$ �
 \centering
 \caption{使用与换件节点}
 \label{tab:life-node}
-\begin{tabularx}{\textwidth}{l>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
+\renewcommand{\tabularxcolumn}[1]{m{#1}}
+\begin{tabularx}{\textwidth}{cCC}
 \hline
 节点 & 条件 & 措施 \\
 \hline
@@ -121,7 +125,8 @@ Miner 线性累积 & 试验分散 2$\sim$5 倍 & 无法修正 & 以 $D\le1.0$ �
 \centering
 \caption{整机寿命五级验证的工作内容与判据}
 \label{tab:life-verify}
-\begin{tabularx}{\textwidth}{l>{\hsize=1.2\hsize\raggedright\arraybackslash}X l>{\hsize=0.8\hsize\raggedright\arraybackslash}X}
+\renewcommand{\tabularxcolumn}[1]{m{#1}}
+\begin{tabularx}{\textwidth}{c>{\hsize=1.2\hsize\centering\arraybackslash}X c>{\hsize=0.8\hsize\centering\arraybackslash}X}
 \hline
 级次 & 工作内容 & 最少样本 & 判据 \\
 \hline

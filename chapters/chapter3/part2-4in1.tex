@@ -583,7 +583,8 @@ $[\tau]$--弹簧材料许用切应力，取 $[\tau]=710\,\text{MPa}$（表\ref{t
 	\small
 	\setlength{\tabcolsep}{3pt}
 	\renewcommand{\arraystretch}{1.05}
-	\begin{tabularx}{\textwidth}{c >{\raggedright\arraybackslash}X c >{\raggedright\arraybackslash}p{1.9cm} c >{\raggedright\arraybackslash}X c >{\raggedright\arraybackslash}p{1.9cm}}
+	\renewcommand{\tabularxcolumn}[1]{m{#1}}
+	\begin{tabularx}{\textwidth}{c C c >{\centering\arraybackslash}m{1.9cm} c C c >{\centering\arraybackslash}m{1.9cm}}
 		\toprule
 		序号 & 名称 & 数量 & 材料 & 序号 & 名称 & 数量 & 材料 \\
 		\midrule

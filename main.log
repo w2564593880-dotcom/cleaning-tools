@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.7.6)  22 DEC 2026 15:05
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.7.6)  22 DEC 2026 19:17
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -2367,7 +2367,7 @@ File: figure/chapter3/wproc-4in1-drill.png Graphic file (type bmp)
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [139] (./chapters/chapter3/part2-4in1-fatigue.tex
-Overfull \hbox (24.4076pt too wide) in paragraph at lines 31--32
+Overfull \hbox (24.4076pt too wide) in paragraph at lines 32--33
 []\TU/SimSun(0)/m/n/12.045 将 评 定 应 力 代 入 计 算 流 程 即 可 复 核 表 中 数 值。|  拉 伸 工 况：| $\OML/cmm/m/it/12.045 ^^[[] \OT1/cmr/m/n/12.045 = 294\OML/cmm/m/it/12.045 :\OT1/cmr/m/n/12.045 1/(1 \OMS/cmsy/m/n/12.045 ^^@ \OT1/cmr/m/n/12.045 294\OML/cmm/m/it/12.045 :\OT1/cmr/m/n/12.045 1/1 033) =
  []
 
@@ -2420,7 +2420,7 @@ File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [149]
-Overfull \hbox (21.97173pt too wide) in paragraph at lines 290--291
+Overfull \hbox (21.97173pt too wide) in paragraph at lines 291--292
 []$\OML/cmm/m/it/12.045 d$\TU/TeXGyreTermesX(0)/m/n/12.045 –\TU/SimSun(0)/m/n/12.045 危 险 截 面 内 径，|  取 与 内 螺 纹 配 合 的 外 螺 纹 小 径 $\OML/cmm/m/it/12.045 d \OT1/cmr/m/n/12.045 = 70\OML/cmm/m/it/12.045 :\OT1/cmr/m/n/12.045 30 []$ |\TU/SimSun(0)/m/n/12.045 （参 见 图 纸 \TU/TeXGyreTermesX(0)/m/n/12.045 DQC700003A–
  []
 
@@ -2547,7 +2547,7 @@ File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [170]
-Overfull \hbox (46.74313pt too wide) in paragraph at lines 35--36
+Overfull \hbox (46.74313pt too wide) in paragraph at lines 36--37
 []\TU/SimSun(0)/m/n/12.045 抗 扭 工 况 无 需 作 \TU/TeXGyreTermesX(0)/m/n/12.045 Goodman \TU/SimSun(0)/m/n/12.045 折 算：| $\OML/cmm/m/it/12.045 ^^[[] \OT1/cmr/m/n/12.045 = 0$\TU/SimSun(0)/m/n/12.045 ，| $\OML/cmm/m/it/12.045 ^^[[] \OT1/cmr/m/n/12.045 = \OML/cmm/m/it/12.045 ^^[[] \OT1/cmr/m/n/12.045 = 597\OML/cmm/m/it/12.045 :\OT1/cmr/m/n/12.045 7$\TU/TeXGyreTermesX(0)/m/n/12.045 MPa\TU/SimSun(0)/m/n/12.045 ，| $\OML/cmm/m/it/12.045 N \OT1/cmr/m/n/12.045 = (4 512\OML/cmm/m/it/12.045 :\OT1/cmr/m/n/12.045 7/597\OML/cmm/m/it/12.045 :\OT1/cmr/m/n/12.045 7)[] =
  []
 
@@ -2580,7 +2580,7 @@ File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 File: figure/chapter3/guolvqi.png Graphic file (type bmp)
 <figure/chapter3/guolvqi.png>
 
-Overfull \hbox (1.33449pt too wide) in paragraph at lines 63--64
+Overfull \hbox (1.33449pt too wide) in paragraph at lines 64--65
 \TU/SimSun(0)/m/n/12.045 工 作 管 柱 过 滤 器，|  同 类 型 工 具 还 有 威 德 福 公 司 的 \TU/TeXGyreTermesX(0)/m/n/12.045 MK3 \TU/SimSun(0)/m/n/12.045 型 \TU/TeXGyreTermesX(0)/m/n/12.045 Clearmax \TU/SimSun(0)/m/n/12.045 过 滤 工 具。| \TU/TeXGyreTermesX(0)/m/n/12.045 MUDGARD
  []
 
@@ -2604,19 +2604,19 @@ Missing character: There is no Ⅵ (U+2165) in font [TeXGyreTermesX-Regular.otf]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
 [182]
-Overfull \hbox (5.96576pt too wide) in paragraph at lines 318--319
+Overfull \hbox (5.96576pt too wide) in paragraph at lines 320--321
 \TU/SimSun(0)/m/n/12.045 头、| \TU/TeXGyreTermesX(0)/m/n/12.045 GLGJ70013A–\TU/SimSun(0)/m/n/12.045 滤 出 接 头、| \TU/TeXGyreTermesX(0)/m/n/12.045 GLGJ70015A–\TU/SimSun(0)/m/n/12.045 下 接 头 技 术 要 求：|  调 质 后 屈 服 强 度 $\OMS/cmsy/m/n/12.045 ^^U \OT1/cmr/m/n/12.045 930$\TU/TeXGyreTermesX(0)/m/n/12.045 MPa\TU/SimSun(0)/m/n/12.045 ） ；| 
  []
 
 
-Overfull \hbox (29.86958pt too wide) in paragraph at lines 320--321
+Overfull \hbox (29.86958pt too wide) in paragraph at lines 322--323
 []$\OML/cmm/m/it/12.045 D$\TU/TeXGyreTermesX(0)/m/n/12.045 —\TU/SimSun(0)/m/n/12.045 危 险 截 面 外 径，| \TU/TeXGyreTermesX(0)/m/n/12.045 mm |\TU/SimSun(0)/m/n/12.045 （与 抗 拉 校 核 各 受 力 件 取 值 相 同：|  图 号 \TU/TeXGyreTermesX(0)/m/n/12.045 GLGJ70001A\TU/SimSun(0)/m/n/12.045 、| \TU/TeXGyreTermesX(0)/m/n/12.045 GLGJ70002A\TU/SimSun(0)/m/n/12.045 、|
  []
 
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
 [183]
-Overfull \hbox (25.87804pt too wide) in paragraph at lines 322--323
+Overfull \hbox (25.87804pt too wide) in paragraph at lines 324--325
 []$\OML/cmm/m/it/12.045 d$\TU/TeXGyreTermesX(0)/m/n/12.045 —\TU/SimSun(0)/m/n/12.045 危 险 截 面 内 径，| \TU/TeXGyreTermesX(0)/m/n/12.045 mm |\TU/SimSun(0)/m/n/12.045 （与 抗 拉 校 核 各 受 力 件 取 值 相 同：|  图 号 \TU/TeXGyreTermesX(0)/m/n/12.045 GLGJ70001A\TU/SimSun(0)/m/n/12.045 、| \TU/TeXGyreTermesX(0)/m/n/12.045 GLGJ70002A\TU/SimSun(0)/m/n/12.045 、|
  []
 
@@ -2626,12 +2626,12 @@ File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [185]
-Overfull \hbox (8.4669pt too wide) in paragraph at lines 405--406
+Overfull \hbox (8.4669pt too wide) in paragraph at lines 407--408
 []|\TU/SimSun(0)/m/n/12.045 （\TU/TeXGyreTermesX(0)/m/n/12.045 1\TU/SimSun(0)/m/n/12.045 ）|  滤 进 接 头 受 拉。|  施 加 的 拉 力 小 于 该 接 头 按 理 论 校 核 所 得 的 最 小 许 用 拉 力 \TU/TeXGyreTermesX(0)/m/n/12.045 2184.4kN
  []
 
 
-Overfull \hbox (14.4894pt too wide) in paragraph at lines 409--410
+Overfull \hbox (14.4894pt too wide) in paragraph at lines 411--412
 []|\TU/SimSun(0)/m/n/12.045 （\TU/TeXGyreTermesX(0)/m/n/12.045 3\TU/SimSun(0)/m/n/12.045 ）|  滤 出 接 头 受 拉。|  施 加 的 拉 力 小 于 该 接 头 按 理 论 校 核 所 得 的 最 小 许 用 拉 力 \TU/TeXGyreTermesX(0)/m/n/12.045 1974.94kN
  []
 
@@ -2653,7 +2653,7 @@ File: figure/simulation/lvjinniuju.png Graphic file (type bmp)
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [187]
-Overfull \hbox (13.17313pt too wide) in paragraph at lines 471--472
+Overfull \hbox (13.17313pt too wide) in paragraph at lines 473--474
 []$\OML/cmm/m/it/12.045 L$\TU/TeXGyreTermesX(0)/m/n/12.045 —\TU/SimSun(0)/m/n/12.045 过 滤 腔 长 度，| \TU/TeXGyreTermesX(0)/m/n/12.045 mm |\TU/SimSun(0)/m/n/12.045 （取 \TU/TeXGyreTermesX(0)/m/n/12.045 4864.56mm\TU/SimSun(0)/m/n/12.045 ，|  图 号 \TU/TeXGyreTermesX(0)/m/n/12.045 GLGJ70012A–\TU/SimSun(0)/m/n/12.045 加 长 过 滤 套 筒、| \TU/TeXGyreTermesX(0)/m/n/12.045 GLGJ70021A–
  []
 
@@ -2680,30 +2680,11 @@ File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [194]
-Underfull \hbox (badness 10000) in paragraph at lines 22--22
-[]|\TU/SimSun(0)/m/n/9.03374 收 回 待 命  |（投 球
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 22--22
-[]|\TU/TeXGyreTermesX(0)/m/n/9.03374 136mm |\TU/SimSun(0)/m/n/9.03374 （本 体
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 24--24
-[]|\TU/SimSun(0)/m/n/9.03374 张 开 刮 削  |（激 活
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 25--25
-[]|\TU/SimSun(0)/m/n/9.03374 复 位 弹 簧 收 回 至
- []
-
 File: figure/chapter3/part5/variable-scrapter-structure.png Graphic file (type bmp)
 <figure/chapter3/part5/variable-scrapter-structure.png>
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
-[195]
+ [195]
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [196]
@@ -2765,7 +2746,7 @@ File: figure/chapter3/bjg700000a-assembly.png Graphic file (type bmp)
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [204]
-Overfull \hbox (3.57924pt too wide) in paragraph at lines 424--425
+Overfull \hbox (3.57924pt too wide) in paragraph at lines 425--426
 []\TU/SimSun(0)/m/n/12.045 本 可 变 径 刮 管 器 应 与 \TU/TeXGyreTermesX(0)/m/n/12.045 7[]\TU/SimSun(0)/m/n/12.045 及 以 上 其 它 刮 管 器 配 合 使 用；|  本 工 具 刮 刀 收 回 外 径 \TU/TeXGyreTermesX(0)/m/n/12.045 136mm\TU/SimSun(0)/m/n/12.045 、|
  []
 
@@ -2851,7 +2832,7 @@ File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 File: figure/research4-6/cosl-header.png Graphic file (type bmp)
 <figure/research4-6/cosl-header.png>
  [220]
-Overfull \hbox (14.87474pt too wide) in paragraph at lines 709--714
+Overfull \hbox (14.87474pt too wide) in paragraph at lines 710--715
 \TU/TeXGyreTermesX(0)/m/n/12.045 5/8[]\TU/SimSun(0)/m/n/12.045 下 部 近 悬 挂 器 井 段  |— —|  可 变 径 刮 管 器 收 回 外 径 \TU/TeXGyreTermesX(0)/m/n/12.045 136mm |\TU/SimSun(0)/m/n/12.045 （本 体 最 大 外 径 \TU/TeXGyreTermesX(0)/m/n/12.045 139.50mm\TU/SimSun(0)/m/n/12.045 ）|
  []
 
@@ -3182,10 +3163,10 @@ Package rerunfilecheck Info: File `main.out' has not changed.
 Here is how much of TeX's memory you used:
  52844 strings out of 470139
  1414026 string characters out of 5477718
- 1766935 words of memory out of 5000000
+ 1767935 words of memory out of 5000000
  80201 multiletter control sequences out of 15000+600000
  658178 words of font info for 224 fonts, out of 8000000 for 9000
  36 hyphenation exceptions out of 8191
  93i,22n,117p,1579b,2334s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on main.xdv (291 pages, 4367248 bytes).
+Output written on main.xdv (291 pages, 4367724 bytes).

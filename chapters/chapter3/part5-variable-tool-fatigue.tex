@@ -11,7 +11,8 @@
 \centering
 \caption{可变径套管刮管工具的疲劳评定结果（200 趟）}
 \label{tab:fatigue_var}
-\begin{tabularx}{\textwidth}{cCCC}
+\renewcommand{\tabularxcolumn}[1]{m{#1}}
+\begin{tabularx}{\textwidth}{>{\centering\arraybackslash}m{4.55cm}CCC}
 \hline
 项目 & 轴向拉伸（$R=0$） & 抗扭（$R=-1$） & 判据 \\
 \hline
@@ -50,7 +51,8 @@
 \centering
 \caption{可变径刮管工具的易损件与换件条件}
 \label{tab:replace_var}
-\begin{tabularx}{\textwidth}{lCCC}
+\renewcommand{\tabularxcolumn}[1]{m{#1}}
+\begin{tabularx}{\textwidth}{cCCC}
 \hline
 零件 & 失效模式 & 判据 & 处理 \\
 \hline

@@ -15,7 +15,7 @@ GGQ95型可变径套管刮管器（图纸型号BJG700000A，7\inch 可变径刮�
     \footnotesize
     \setlength{\tabcolsep}{4pt}
     \renewcommand{\arraystretch}{1.3}
-    \begin{tabular}{p{2.4cm}p{2.6cm}p{2.2cm}p{2.6cm}p{3.4cm}}
+    \begin{tabular}{>{\centering\arraybackslash}m{2.4cm}>{\centering\arraybackslash}m{2.6cm}>{\centering\arraybackslash}m{2.2cm}>{\centering\arraybackslash}m{2.6cm}>{\centering\arraybackslash}m{3.4cm}}
         \toprule
         工作状态 & 球座位置 & 剪钉与活塞腔 & 刮刀外径 & 可进行的作业 \\
         \midrule
@@ -363,7 +363,8 @@ $d$--连杆销的最小直径，mm（取 10\,mm，图号 BJG700005A--活动座�
 	\footnotesize
 	\setlength{\tabcolsep}{3pt}
 	\renewcommand{\arraystretch}{1.05}
-	\begin{tabularx}{\textwidth}{c >{\raggedright\arraybackslash}X c >{\raggedright\arraybackslash}p{2.0cm} c >{\raggedright\arraybackslash}X c >{\raggedright\arraybackslash}p{2.0cm}}
+	\renewcommand{\tabularxcolumn}[1]{m{#1}}
+	\begin{tabularx}{\textwidth}{c C c >{\centering\arraybackslash}m{2.0cm} c C c >{\centering\arraybackslash}m{2.0cm}}
 		\toprule
 		序号 & 名称 & 数量 & 材料 & 序号 & 名称 & 数量 & 材料 \\
 		\midrule
@@ -555,7 +556,7 @@ $d$--连杆销的最小直径，mm（取 10\,mm，图号 BJG700005A--活动座�
     \footnotesize % 代号较长，缩小字号以适应表格宽度
     \setlength{\tabcolsep}{4pt} % 减小列间距，避免超出正文版心
     \renewcommand{\arraystretch}{1.35} % 调整行间距，使表格不拥挤
-    \begin{tabular}{clllc}
+    \begin{tabular}{ccccc}
         \toprule
         序号 & 代号 & 名称 & 材料 & 单套数量 \\
         \midrule
